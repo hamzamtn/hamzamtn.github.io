@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Files Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Smart Files app. Your files never leave your device; the free app shows ads from Google AdMob.">
+<style>
+  :root {
+    --bg: #f7f6fb;
+    --card: #ffffff;
+    --text: #1d1b26;
+    --muted: #5d5970;
+    --accent: #5b21d6;
+    --accent-soft: #efe9fd;
+    --border: #e4e0ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121018;
+      --card: #1c1a24;
+      --text: #ece9f5;
+      --muted: #aaa5bd;
+      --accent: #b69cff;
+      --accent-soft: #2a2340;
+      --border: #2f2b3b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { margin-bottom: 20px; }
+  h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 6px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
+  h3 { font-size: 1.05rem; margin: 20px 0 6px; }
+  p, li { color: var(--text); }
+  .muted { color: var(--muted); font-size: .95rem; }
+  .summary {
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin: 16px 0;
+  }
+  .summary p { margin: 0; font-weight: 600; }
+  ul { padding-left: 1.3em; }
+  li { margin: 4px 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .88em;
+    background: var(--accent-soft);
+    padding: 1px 5px;
+    border-radius: 5px;
+    overflow-wrap: anywhere;
+  }
+  .table-wrap { overflow-x: auto; margin: 10px 0; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: 0; }
+  th { font-weight: 700; background: var(--accent-soft); }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  nav { margin: 16px 0 8px; font-size: .95rem; }
+  nav a { margin-right: 12px; white-space: nowrap; display: inline-block; }
+  footer { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Smart Files — Privacy Policy</h1>
+    <p class="muted">Effective date: 18 November 2026</p>
+    <nav>
+      <a href="#data">Data</a>
+      <a href="#permissions">Permissions</a>
+      <a href="#photos">Photos</a>
+      <a href="#ads">Advertising</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <p>This policy explains how the <strong>Smart Files</strong> app (Android package
+  <code>com.smartfilemanager.smart_file_manager</code>, also available on iPhone and iPad) handles
+  your information.</p>
+
+  <div class="summary">
+    <p>The short version: your files stay on your device. Smart Files scans, compares, sorts and
+    cleans your files locally and never uploads your files, file names or file contents. The app is
+    free and shows ads from Google AdMob; the ads system is the only part of the app that sends data
+    off your device.</p>
+  </div>
+
+  <h2 id="short">1. The short version</h2>
+  <ul>
+    <li>Smart Files has <strong>no account</strong>, <strong>no sign-in</strong> and <strong>no server of its own</strong>. We (the developer) do not receive your files or any information about you.</li>
+    <li>All scanning, duplicate detection, organizing and cleaning happens <strong>on your phone or tablet</strong>. Your files, file names, folder names, file contents and photos <strong>never leave your device</strong>.</li>
+    <li>The app is <strong>free</strong> and is paid for by <strong>ads</strong>. Ads are provided by <strong>Google AdMob</strong> (Google Mobile Ads SDK). To show and measure ads, the Google Mobile Ads SDK sends some data to Google, described in <a href="#ads">section 5</a>.</li>
+    <li>There is no other analytics and no crash-reporting tool in the app.</li>
+  </ul>
+
+  <h2 id="data">2. Information we collect</h2>
+  <p><strong>We, the developer, do not collect any personal information.</strong> We have no server and receive no data from the app.</p>
+  <p>What the app keeps <strong>on your device only</strong>:</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>What</th><th>Why</th><th>Where it stays</th></tr></thead>
+      <tbody>
+        <tr><td>A list of your files (paths, sizes, dates) from the last scan</td><td>So the app opens instantly instead of re-scanning every time</td><td>Inside the app's private storage on your device</td></tr>
+        <tr><td>Fingerprints (hashes) of files checked for duplicates</td><td>So a repeat duplicate search only reads files that changed</td><td>Inside the app's private storage on your device</td></tr>
+        <tr><td>Your settings (theme, accent colour, recycle-bin period, etc.)</td><td>To remember your choices</td><td>Inside the app's private storage on your device</td></tr>
+        <tr><td>Files you delete</td><td>Kept in the app's recycle bin so you can restore them for 7, 30 or 60 days</td><td>In a hidden <code>.SmartFilesBin</code> folder on the same storage as the file</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>This data is never uploaded. Uninstalling the app removes its private storage. (On Android, the
+  recycle-bin folder is on your shared storage; empty the recycle bin in the app before uninstalling
+  if you want those files removed too.)</p>
+  <p>The data collected by Google's advertising SDK is described in <a href="#ads">section 5</a>.</p>
+
+  <h2 id="permissions">3. Permissions and why we need them</h2>
+  <h3>Android</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Permission</th><th>When</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td><strong>All files access</strong> (<code>MANAGE_EXTERNAL_STORAGE</code>)</td><td>Android 11 and newer</td><td>Smart Files is a file manager. It needs to see and manage all of your files to measure storage, find large files and exact duplicates of any type (documents, APKs, archives, photos, videos…), clean the Downloads folder, organize documents, remove empty folders, and copy, move, rename or delete files you choose.</td></tr>
+        <tr><td><strong>Read / write storage</strong> (<code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>)</td><td>Android 10 and older (read up to Android 12)</td><td>The same purpose on older Android versions, which use these permissions instead of "All files access".</td></tr>
+        <tr><td><strong>Internet</strong> and <strong>network state</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>All versions</td><td>Used only by the Google Mobile Ads SDK to load ads and the consent form. Your files are never sent over the internet.</td></tr>
+        <tr><td><strong>Advertising ID</strong> (<code>com.google.android.gms.permission.AD_ID</code>)</td><td>Android 13 and newer</td><td>Added by the Google Mobile Ads SDK so it can read your device's advertising ID (see <a href="#ads">section 5</a>). You can reset or delete it in your phone's settings.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>You can refuse or later turn off file access in your phone's <strong>Settings</strong>. The app will
+  then explain that it cannot scan your storage, and nothing else is affected.</p>
+  <p>Smart Files does <strong>not</strong> request access to your contacts, precise location, camera,
+  microphone, phone or SMS.</p>
+
+  <h3>iPhone and iPad</h3>
+  <p>iOS does not let apps read your whole device. Smart Files manages only:</p>
+  <ul>
+    <li><strong>Its own folder</strong>, which you can see in <strong>Files ▸ On My iPhone ▸ Smart Files</strong>. You decide which files to put there.</li>
+    <li><strong>Your Photos library</strong> (only if you allow it) — see <a href="#photos">section 4</a>.</li>
+    <li><strong>App Tracking Transparency</strong>: iOS may ask whether Smart Files may track you across apps and websites owned by other companies. This is only used for ads — see <a href="#ads">section 5</a>.</li>
+  </ul>
+
+  <h2 id="photos">4. Photos access (iPhone and iPad)</h2>
+  <p>If you allow it, Smart Files reads your Photos library <strong>on your device</strong> to find
+  duplicate photos and videos. iOS will ask for your permission first (the reason is shown in the
+  system prompt). You can allow full access, limited access to selected photos, or refuse — and
+  change this at any time in <strong>Settings ▸ Privacy &amp; Security ▸ Photos ▸ Smart Files</strong>.</p>
+  <ul>
+    <li>Photos and videos are compared on the device. Nothing is uploaded.</li>
+    <li>When you delete duplicates, iOS asks you to confirm, and the items go to the system
+      <strong>Recently Deleted</strong> album, where you can recover them for the period iOS allows.</li>
+    <li>Smart Files does not read photo locations, faces or any other metadata for any other purpose,
+      and does not share your photos with anyone, including the ads SDK.</li>
+  </ul>
+
+  <h2 id="ads">5. Advertising (Google AdMob)</h2>
+  <p>Smart Files is free because it shows ads: a small banner at the bottom of the main tabs and list
+  screens and, sometimes, a full-screen ad after you delete files to the recycle bin, organize files or
+  remove empty folders (at most once every 3 minutes, and never when you open the app). Ads are
+  served by <strong>Google AdMob</strong>, using the <strong>Google Mobile Ads SDK</strong>.</p>
+  <p><strong>What the ads SDK collects.</strong> To show ads, measure them and prevent fraud, the Google
+  Mobile Ads SDK may collect and send to Google:</p>
+  <ul>
+    <li><strong>Device or other identifiers</strong>, such as your device's advertising ID (Android) or, only if you allow tracking, the IDFA (iOS);</li>
+    <li><strong>App interactions and diagnostics</strong>, such as ad views and taps, app launches, and performance and crash information related to ads;</li>
+    <li>your <strong>IP address</strong>, from which an <strong>approximate location</strong> (for example your country or city) may be estimated.</li>
+  </ul>
+  <p>This data is used for <strong>advertising and marketing, analytics, and fraud prevention and
+  security</strong>, and is sent <strong>encrypted</strong> (HTTPS). Google processes it under its own policies:</p>
+  <ul>
+    <li><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a></li>
+    <li><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
+  </ul>
+  <p>The ads SDK does <strong>not</strong> receive your files, file names, file contents or photos.</p>
+
+  <h3>Consent (EEA, UK and Switzerland)</h3>
+  <p>If you are in the European Economic Area, the United Kingdom or Switzerland, Smart Files shows
+  Google's consent form (Google User Messaging Platform) before personalized ads are shown. You can
+  choose to allow personalized ads, or refuse; if you refuse, you may still see
+  <strong>non-personalized ads</strong>, which are based on general context (such as the app and your
+  approximate location) rather than your interests. Where Google's consent rules require it (for example in the EEA and the UK), the app's
+  <strong>Settings</strong> screen shows a <strong>Privacy options</strong> entry, where you can review or change
+  your choice at any time.</p>
+
+  <h3>Personalized vs non-personalized ads</h3>
+  <p>Personalized ads use your advertising ID and activity to show ads that match your interests.
+  Non-personalized ads do not use your past activity.</p>
+
+  <h3>How to opt out of personalized ads</h3>
+  <ul>
+    <li><strong>Android:</strong> open <strong>Settings ▸ Google ▸ Ads</strong> (on some phones <strong>Settings ▸ Privacy ▸ Ads</strong>) and choose <strong>Delete advertising ID</strong> (or <strong>Reset advertising ID</strong> / <strong>Opt out of Ads Personalization</strong> on older versions).</li>
+    <li><strong>iPhone / iPad:</strong> open <strong>Settings ▸ Privacy &amp; Security ▸ Tracking</strong> and turn off <strong>Allow Apps to Request to Track</strong>, or turn it off for Smart Files only. If you choose <strong>Ask App Not to Track</strong> when Smart Files asks, the IDFA is not shared.</li>
+    <li>Anyone can also manage Google ad settings at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a>.</li>
+  </ul>
+  <p><strong>Without internet</strong> the app keeps working fully; it simply shows no ads.</p>
+
+  <h2 id="sharing">6. Sharing and opening files</h2>
+  <p>When you choose <strong>Share</strong> or <strong>Open</strong> on a file, Smart Files hands that file to the app
+  you pick (for example a messaging app or a PDF viewer) using your phone's standard share/open
+  screen. What that other app does with the file is covered by its own privacy policy. Smart Files
+  never shares your files on its own.</p>
+
+  <h2 id="children">7. Children</h2>
+  <p>Smart Files is a general utility app and is <strong>not directed at children under 13</strong> (or the
+  minimum age in your country). We do not knowingly collect personal information from children. If
+  you believe a child has used the app and you want to make sure no advertising data is linked to
+  them, reset the device's advertising ID as described in <a href="#ads">section 5</a>, or contact us.</p>
+
+  <h2 id="security">8. Security</h2>
+  <p>Your files never leave your device, so they are protected by your device's own security
+  (screen lock, encryption). Data sent by the ads SDK is encrypted in transit. Deleting a file in
+  Smart Files first moves it to the recycle bin so mistakes can be undone.</p>
+
+  <h2 id="changes">9. Changes to this policy</h2>
+  <p>If we change this policy, we will update this page and the <strong>Effective date</strong> above. If a
+  future version of the app collected new kinds of data, we would say so clearly here and in the app
+  store listing <strong>before</strong> that version is released.</p>
+
+  <h2 id="contact">10. Contact</h2>
+  <p>Questions about this policy or the app:</p>
+  <p><strong>Email:</strong> <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+
+
+  <footer class="muted">
+    <p>Smart Files · Effective 18 November 2026</p>
+  </footer>
+</main>
+</body>
+</html>
