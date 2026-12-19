@@ -5,25 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Smart Files Privacy Policy</title>
 <meta name="description" content="Privacy policy for the Smart Files app. Your files never leave your device; the free app shows ads from Google AdMob.">
+<link rel="icon" href="icon.png">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f6fb">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1117">
 <style>
+  /* Colours, font and corner radius match the Smart Files app (lib/core/theme/app_theme.dart). */
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; font-display: swap; src: url("fonts/PlusJakartaSans-400.ttf") format("truetype"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; font-display: swap; src: url("fonts/PlusJakartaSans-700.ttf") format("truetype"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; font-display: swap; src: url("fonts/PlusJakartaSans-800.ttf") format("truetype"); }
   :root {
-    --bg: #f7f6fb;
+    color-scheme: light dark;
+    --bg: #f5f6fb;
     --card: #ffffff;
-    --text: #1d1b26;
-    --muted: #5d5970;
-    --accent: #5b21d6;
-    --accent-soft: #efe9fd;
-    --border: #e4e0ef;
+    --soft: #eff0f8;
+    --text: #111827;
+    --muted: #565d6d;
+    --accent: #4338ca;
+    --border: #e4e6f0;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #121018;
-      --card: #1c1a24;
-      --text: #ece9f5;
-      --muted: #aaa5bd;
-      --accent: #b69cff;
-      --accent-soft: #2a2340;
-      --border: #2f2b3b;
+      --bg: #0f1117;
+      --card: #151821;
+      --soft: #1e2230;
+      --text: #ffffff;
+      --muted: #a9afc0;
+      --accent: #8686f8;
+      --border: #2a2f40;
     }
   }
   * { box-sizing: border-box; }
@@ -32,49 +40,80 @@
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font: 16px/1.6 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   }
-  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
-  header { margin-bottom: 20px; }
-  h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 6px; }
-  h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
-  h3 { font-size: 1.05rem; margin: 20px 0 6px; }
-  p, li { color: var(--text); }
-  .muted { color: var(--muted); font-size: .95rem; }
-  .summary {
-    background: var(--accent-soft);
+  main { max-width: 760px; margin: 0 auto; padding: 16px 16px 40px; }
+  header {
+    background: linear-gradient(135deg, #4f46e5, #7c3aed 55%, #a855f7);
+    color: #ffffff;
+    border-radius: 28px;
+    padding: 24px 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 12px 28px rgba(109, 40, 217, .3);
+  }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 64px; height: 64px; border-radius: 18px; flex: none; }
+  h1 { font-size: 1.55rem; font-weight: 800; line-height: 1.25; letter-spacing: -.02em; margin: 0 0 4px; }
+  header .muted { color: #ffffff; margin: 0; }
+  h2 { font-size: 1.15rem; font-weight: 800; letter-spacing: -.01em; margin: 0 0 8px; }
+  h3 { font-size: 1rem; font-weight: 700; margin: 20px 0 6px; }
+  .muted { color: var(--muted); font-size: .92rem; }
+  .card, .summary {
+    background: var(--card);
     border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 14px 18px;
-    margin: 16px 0;
+    border-radius: 20px;
+    padding: 18px;
+    margin: 14px 0;
+    scroll-margin-top: 12px;
   }
-  .summary p { margin: 0; font-weight: 600; }
+  .card > :last-child { margin-bottom: 0; }
+  .summary { border-left: 4px solid #7c3aed; }
+  .summary p { margin: 0; font-weight: 700; }
   ul { padding-left: 1.3em; }
   li { margin: 4px 0; }
   code {
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size: .88em;
-    background: var(--accent-soft);
+    font-size: .86em;
+    background: var(--soft);
     padding: 1px 5px;
-    border-radius: 5px;
+    border-radius: 6px;
     overflow-wrap: anywhere;
   }
-  .table-wrap { overflow-x: auto; margin: 10px 0; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
-  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  .table-wrap { overflow-x: auto; margin: 10px 0; border: 1px solid var(--border); border-radius: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
   th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
   tr:last-child td { border-bottom: 0; }
-  th { font-weight: 700; background: var(--accent-soft); }
+  th { font-weight: 700; background: var(--soft); }
   a { color: var(--accent); overflow-wrap: anywhere; }
-  nav { margin: 16px 0 8px; font-size: .95rem; }
-  nav a { margin-right: 12px; white-space: nowrap; display: inline-block; }
-  footer { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 16px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; font-size: .9rem; }
+  nav a { color: #4338ca; background: #ffffff; font-weight: 700; text-decoration: none; padding: 7px 14px; border-radius: 999px; }
+  a:focus-visible { outline: 3px solid #a855f7; outline-offset: 2px; }
+  footer { margin-top: 24px; text-align: center; }
+  @media (max-width: 560px) {
+    /* Stack table rows so nothing needs sideways scrolling on a phone. */
+    thead { display: none; }
+    table, tbody, tr, td { display: block; }
+    td { border-bottom: 0; padding: 4px 14px; }
+    td:first-child { padding-top: 12px; font-weight: 700; }
+    td:last-child { padding-bottom: 12px; }
+    tr { border-bottom: 1px solid var(--border); }
+    tr:last-child { border-bottom: 0; }
+    td::before { display: block; color: var(--muted); font-size: .78rem; font-weight: 700; }
+    td:nth-child(2)::before { content: var(--c2); }
+    td:nth-child(3)::before { content: var(--c3); }
+  }
 </style>
 </head>
 <body>
 <main>
   <header>
-    <h1>Smart Files — Privacy Policy</h1>
-    <p class="muted">Effective date: 18 November 2026</p>
+    <div class="brand">
+      <img src="icon.png" alt="" width="64" height="64">
+      <div>
+        <h1>Smart Files — Privacy Policy</h1>
+        <p class="muted">Effective date: 18 November 2026</p>
+      </div>
+    </div>
     <nav>
       <a href="#data">Data</a>
       <a href="#permissions">Permissions</a>
@@ -95,19 +134,22 @@
     off your device.</p>
   </div>
 
-  <h2 id="short">1. The short version</h2>
+  <section class="card" id="short">
+  <h2>1. The short version</h2>
   <ul>
     <li>Smart Files has <strong>no account</strong>, <strong>no sign-in</strong> and <strong>no server of its own</strong>. We (the developer) do not receive your files or any information about you.</li>
     <li>All scanning, duplicate detection, organizing and cleaning happens <strong>on your phone or tablet</strong>. Your files, file names, folder names, file contents and photos <strong>never leave your device</strong>.</li>
     <li>The app is <strong>free</strong> and is paid for by <strong>ads</strong>. Ads are provided by <strong>Google AdMob</strong> (Google Mobile Ads SDK). To show and measure ads, the Google Mobile Ads SDK sends some data to Google, described in <a href="#ads">section 5</a>.</li>
     <li>There is no other analytics and no crash-reporting tool in the app.</li>
   </ul>
+  </section>
 
-  <h2 id="data">2. Information we collect</h2>
+  <section class="card" id="data">
+  <h2>2. Information we collect</h2>
   <p><strong>We, the developer, do not collect any personal information.</strong> We have no server and receive no data from the app.</p>
   <p>What the app keeps <strong>on your device only</strong>:</p>
   <div class="table-wrap">
-    <table>
+    <table style="--c2:'Why';--c3:'Where it stays'">
       <thead><tr><th>What</th><th>Why</th><th>Where it stays</th></tr></thead>
       <tbody>
         <tr><td>A list of your files (paths, sizes, dates) from the last scan</td><td>So the app opens instantly instead of re-scanning every time</td><td>Inside the app's private storage on your device</td></tr>
@@ -121,11 +163,13 @@
   recycle-bin folder is on your shared storage; empty the recycle bin in the app before uninstalling
   if you want those files removed too.)</p>
   <p>The data collected by Google's advertising SDK is described in <a href="#ads">section 5</a>.</p>
+  </section>
 
-  <h2 id="permissions">3. Permissions and why we need them</h2>
+  <section class="card" id="permissions">
+  <h2>3. Permissions and why we need them</h2>
   <h3>Android</h3>
   <div class="table-wrap">
-    <table>
+    <table style="--c2:'When';--c3:'Why'">
       <thead><tr><th>Permission</th><th>When</th><th>Why</th></tr></thead>
       <tbody>
         <tr><td><strong>All files access</strong> (<code>MANAGE_EXTERNAL_STORAGE</code>)</td><td>Android 11 and newer</td><td>Smart Files is a file manager. It needs to see and manage all of your files to measure storage, find large files and exact duplicates of any type (documents, APKs, archives, photos, videos…), clean the Downloads folder, organize documents, remove empty folders, and copy, move, rename or delete files you choose.</td></tr>
@@ -147,8 +191,10 @@
     <li><strong>Your Photos library</strong> (only if you allow it) — see <a href="#photos">section 4</a>.</li>
     <li><strong>App Tracking Transparency</strong>: iOS may ask whether Smart Files may track you across apps and websites owned by other companies. This is only used for ads — see <a href="#ads">section 5</a>.</li>
   </ul>
+  </section>
 
-  <h2 id="photos">4. Photos access (iPhone and iPad)</h2>
+  <section class="card" id="photos">
+  <h2>4. Photos access (iPhone and iPad)</h2>
   <p>If you allow it, Smart Files reads your Photos library <strong>on your device</strong> to find
   duplicate photos and videos. iOS will ask for your permission first (the reason is shown in the
   system prompt). You can allow full access, limited access to selected photos, or refuse — and
@@ -160,8 +206,10 @@
     <li>Smart Files does not read photo locations, faces or any other metadata for any other purpose,
       and does not share your photos with anyone, including the ads SDK.</li>
   </ul>
+  </section>
 
-  <h2 id="ads">5. Advertising (Google AdMob)</h2>
+  <section class="card" id="ads">
+  <h2>5. Advertising (Google AdMob)</h2>
   <p>Smart Files is free because it shows ads: a small banner at the bottom of the main tabs and list
   screens and, sometimes, a full-screen ad after you delete files to the recycle bin, organize files or
   remove empty folders (at most once every 3 minutes, and never when you open the app). Ads are
@@ -201,32 +249,43 @@
     <li>Anyone can also manage Google ad settings at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a>.</li>
   </ul>
   <p><strong>Without internet</strong> the app keeps working fully; it simply shows no ads.</p>
+  </section>
 
-  <h2 id="sharing">6. Sharing and opening files</h2>
+  <section class="card" id="sharing">
+  <h2>6. Sharing and opening files</h2>
   <p>When you choose <strong>Share</strong> or <strong>Open</strong> on a file, Smart Files hands that file to the app
   you pick (for example a messaging app or a PDF viewer) using your phone's standard share/open
   screen. What that other app does with the file is covered by its own privacy policy. Smart Files
   never shares your files on its own.</p>
+  </section>
 
-  <h2 id="children">7. Children</h2>
+  <section class="card" id="children">
+  <h2>7. Children</h2>
   <p>Smart Files is a general utility app and is <strong>not directed at children under 13</strong> (or the
   minimum age in your country). We do not knowingly collect personal information from children. If
   you believe a child has used the app and you want to make sure no advertising data is linked to
   them, reset the device's advertising ID as described in <a href="#ads">section 5</a>, or contact us.</p>
+  </section>
 
-  <h2 id="security">8. Security</h2>
+  <section class="card" id="security">
+  <h2>8. Security</h2>
   <p>Your files never leave your device, so they are protected by your device's own security
   (screen lock, encryption). Data sent by the ads SDK is encrypted in transit. Deleting a file in
   Smart Files first moves it to the recycle bin so mistakes can be undone.</p>
+  </section>
 
-  <h2 id="changes">9. Changes to this policy</h2>
+  <section class="card" id="changes">
+  <h2>9. Changes to this policy</h2>
   <p>If we change this policy, we will update this page and the <strong>Effective date</strong> above. If a
   future version of the app collected new kinds of data, we would say so clearly here and in the app
   store listing <strong>before</strong> that version is released.</p>
+  </section>
 
-  <h2 id="contact">10. Contact</h2>
+  <section class="card" id="contact">
+  <h2>10. Contact</h2>
   <p>Questions about this policy or the app:</p>
   <p><strong>Email:</strong> <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+  </section>
 
 
   <footer class="muted">
