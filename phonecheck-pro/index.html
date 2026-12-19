@@ -5,25 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PhoneCheck Pro Privacy Policy</title>
 <meta name="description" content="Privacy policy for the PhoneCheck Pro app.">
+<meta name="theme-color" content="#f4f7fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="icon.png">
 <style>
+  /* Colours come from the app: lib/core/theme/app_theme.dart */
   :root {
-    --bg: #f7f6fb;
+    color-scheme: light dark;
+    --bg: #f4f7fa;
     --card: #ffffff;
-    --text: #1d1b26;
-    --muted: #5d5970;
-    --accent: #5b21d6;
-    --accent-soft: #efe9fd;
-    --border: #e4e0ef;
+    --text: #0f172a;
+    --muted: #56647a;
+    --accent: #0f766e;
+    --accent-soft: #e3f1ef;
+    --border: #e2e8f0;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #121018;
-      --card: #1c1a24;
-      --text: #ece9f5;
-      --muted: #aaa5bd;
-      --accent: #b69cff;
-      --accent-soft: #2a2340;
-      --border: #2f2b3b;
+      --bg: #0b1120;
+      --card: #131c31;
+      --text: #f8fafc;
+      --muted: #a3b1c6;
+      --accent: #2dd4bf;
+      --accent-soft: #1b2742;
+      --border: #263554;
     }
   }
   * { box-sizing: border-box; }
@@ -32,25 +37,35 @@
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font: 16px/1.6 Roboto, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   }
-  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
-  header { margin-bottom: 20px; }
-  h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 6px; }
-  h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
-  h3 { font-size: 1.05rem; margin: 20px 0 6px; }
-  p, li { color: var(--text); }
-  .muted { color: var(--muted); font-size: .95rem; }
-  .summary {
-    background: var(--accent-soft);
+  main { max-width: 760px; margin: 0 auto; padding: 16px 16px 48px; }
+  header {
+    background: linear-gradient(135deg, #0f766e, #0b5f59);
+    color: #ffffff;
+    border-radius: 24px;
+    padding: 24px;
+    margin-bottom: 16px;
+  }
+  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  .brand img { width: 52px; height: 52px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .35); }
+  .brand span { font-size: 1.1rem; font-weight: 700; }
+  h1 { font-size: 1.8rem; line-height: 1.25; letter-spacing: -.01em; margin: 0 0 8px; }
+  header p { margin: 0; font-size: .95rem; }
+  header code { background: rgba(255, 255, 255, .16); font-size: .78em; }
+  section {
+    background: var(--card);
     border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 14px 18px;
-    margin: 16px 0;
+    border-radius: 20px;
+    padding: 18px 20px;
+    margin-bottom: 12px;
   }
-  .summary p { margin: 0; font-weight: 600; }
-  ul { padding-left: 1.3em; }
-  li { margin: 4px 0; }
+  section > :first-child { margin-top: 0; }
+  section > :last-child { margin-bottom: 0; }
+  h2 { font-size: 1.2rem; line-height: 1.3; margin: 0 0 8px; color: var(--accent); }
+  ul { padding-left: 1.3em; margin: 8px 0; }
+  li { margin: 6px 0; }
+  li::marker { color: var(--accent); }
   code {
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     font-size: .88em;
@@ -59,24 +74,26 @@
     border-radius: 5px;
     overflow-wrap: anywhere;
   }
-  .table-wrap { overflow-x: auto; margin: 10px 0; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
-  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
-  tr:last-child td { border-bottom: 0; }
-  th { font-weight: 700; background: var(--accent-soft); }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; margin: 10px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--border); }
+  th:last-child, td:last-child { padding-right: 0; }
+  tbody tr:last-child td { border-bottom: 0; }
+  th { font-weight: 700; color: var(--muted); }
+  td:first-child { font-weight: 600; width: 30%; }
   a { color: var(--accent); overflow-wrap: anywhere; }
-  nav { margin: 16px 0 8px; font-size: .95rem; }
-  nav a { margin-right: 12px; white-space: nowrap; display: inline-block; }
-  footer { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 16px; }
 </style>
 </head>
 <body>
 <main>
 <header>
-<h1>PhoneCheck Pro: Privacy Policy</h1>
-<p class="muted">Effective date: 18 December 2026<br>Android package <code>com.mobiletester.phonecheck.phonecheck_pro</code></p>
+<div class="brand"><img src="icon.png" alt="" width="52" height="52"><span>PhoneCheck Pro</span></div>
+<h1>Privacy Policy</h1>
+<p>Effective date: 19 December 2026<br>Android package <code>com.mobiletester.phonecheck.phonecheck_pro</code></p>
 </header>
+<section>
 <p>PhoneCheck Pro tests the hardware and software of your phone. It has no account and no server of its own. It shows ads from Google AdMob.</p>
+</section>
+<section>
 <h2>What stays on your phone</h2>
 <ul>
 <li>Test results and up to 30 saved reports, including device model, battery, storage and network details.</li>
@@ -84,30 +101,40 @@
 <li>Anything you type in Phone Inspection: the IMEI, condition answers and notes.</li>
 </ul>
 <p>Deleting a report, clearing the inspection, or uninstalling the app removes this data. Android cloud backup is turned off for the app.</p>
+</section>
+<section>
 <h2>What leaves your phone</h2>
 <ul>
 <li><strong>Reports you share.</strong> A PDF or text summary goes only to the person or app you choose. It can include the IMEI you entered. GPS coordinates are left out of the PDF.</li>
 <li><strong>Ads.</strong> Google AdMob loads the ads. Google may collect your advertising ID, IP address (which gives a rough location), device information and how you interact with ads. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses this data</a>. In the EEA and UK you are asked for consent first, and you can change it in Tools, About &amp; Privacy. Your test results, reports and IMEI are not given to Google, and ads do not appear during tests.</li>
 <li><strong>Internet check.</strong> The network test looks up the address <code>dns.google</code> to see whether the internet is reachable. Your DNS provider sees that lookup. No report data is sent.</li>
 </ul>
+</section>
+<section>
 <h2>Permissions</h2>
-<div class="table-wrap"><table>
+<table>
 <thead><tr><th>Permission</th><th>Why it is used</th></tr></thead>
 <tbody>
 <tr><td>Camera</td><td>Live preview in the camera tests. No photo or video is saved.</td></tr>
 <tr><td>Microphone</td><td>Records a clip of about 3 seconds for you to hear back. It stays in the app's memory, is never uploaded, and is gone when the next recording replaces it or the app closes.</td></tr>
 <tr><td>Location</td><td>Checks GPS accuracy once per scan. Coordinates are kept in the saved report on your phone.</td></tr>
-<tr><td>Physical activity</td><td>Reads the step sensor.</td></tr>
 <tr><td>Biometrics</td><td>The system does the check. The app only learns whether it matched.</td></tr>
 <tr><td>Bluetooth, Wi-Fi, NFC</td><td>Reads whether each radio is present and turned on.</td></tr>
-</tbody></table></div>
+</tbody></table>
 <p>You can refuse any permission. The related test is then skipped or shown as a warning.</p>
+</section>
+<section>
 <h2>Children</h2>
 <p>PhoneCheck Pro is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
+</section>
+<section>
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the new version is posted on this page with a new effective date.</p>
+</section>
+<section>
 <h2>Contact</h2>
 <p>Questions about this policy or the app: <a href="mailto:srwebgeek@gmail.com" rel="noopener">srwebgeek@gmail.com</a></p>
+</section>
 </main>
 </body>
 </html>
