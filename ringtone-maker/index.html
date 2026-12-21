@@ -1,112 +1,174 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ringtone Maker Privacy Policy</title>
-<meta name="description" content="Privacy policy for the Ringtone Maker app.">
+<title>Ringtone Maker: Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Ringtone Maker Android app.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F5FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0C15" media="(prefers-color-scheme: dark)">
 <style>
+  @font-face { font-family: Poppins; font-weight: 400; font-display: swap; src: url(fonts/Poppins-Regular.ttf) format("truetype"); }
+  @font-face { font-family: Poppins; font-weight: 500; font-display: swap; src: url(fonts/Poppins-Medium.ttf) format("truetype"); }
+  @font-face { font-family: Poppins; font-weight: 600; font-display: swap; src: url(fonts/Poppins-SemiBold.ttf) format("truetype"); }
+  @font-face { font-family: Poppins; font-weight: 700; font-display: swap; src: url(fonts/Poppins-Bold.ttf) format("truetype"); }
+
+  /* Colours from the app (lib/core/theme/app_colors.dart). */
   :root {
-    --bg: #f7f6fb;
-    --card: #ffffff;
-    --text: #1d1b26;
-    --muted: #5d5970;
-    --accent: #5b21d6;
-    --accent-soft: #efe9fd;
-    --border: #e4e0ef;
+    --violet: #7C5CFF; --pink: #FF4D8D; --coral: #FF7A59;
+    --bg: #F6F5FB; --surface: #FFFFFF; --surface-high: #F0EEF8; --outline: #E2DFEE;
+    --text: #1B1830; --muted: #625D7A; --heading: #5B3FE0; --link: #6A46F5;
+    --shadow: 0 8px 28px rgba(76, 52, 170, .08);
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #121018;
-      --card: #1c1a24;
-      --text: #ece9f5;
-      --muted: #aaa5bd;
-      --accent: #b69cff;
-      --accent-soft: #2a2340;
-      --border: #2f2b3b;
+      --bg: #0D0C15; --surface: #15131F; --surface-high: #1D1A2B; --outline: #2E2A44;
+      --text: #ECEAF6; --muted: #A29DBA; --heading: #B7A6FF; --link: #C4B5FF;
+      --shadow: none;
     }
   }
+
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
   body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 400 15px/1.7 Poppins, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
-  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
-  header { margin-bottom: 20px; }
-  h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 6px; }
-  h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
-  h3 { font-size: 1.05rem; margin: 20px 0 6px; }
-  p, li { color: var(--text); }
-  .muted { color: var(--muted); font-size: .95rem; }
-  .summary {
-    background: var(--accent-soft);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 14px 18px;
-    margin: 16px 0;
+
+  .hero {
+    background: linear-gradient(135deg, var(--violet), var(--pink));
+    color: #fff; padding: 44px 20px 84px; text-align: center;
   }
-  .summary p { margin: 0; font-weight: 600; }
-  ul { padding-left: 1.3em; }
+  .icon {
+    width: 76px; height: 76px; margin: 0 auto 16px; border-radius: 24px;
+    display: grid; place-items: center;
+    background: rgba(255, 255, 255, .18); border: 1px solid rgba(255, 255, 255, .35);
+    box-shadow: 0 10px 30px rgba(40, 10, 90, .25);
+  }
+  .hero h1 { margin: 0; font-size: clamp(24px, 5vw, 32px); font-weight: 700; line-height: 1.25; }
+  .hero p { margin: 6px 0 0; opacity: .9; font-weight: 500; }
+  .chips { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .chip {
+    font-size: 12.5px; font-weight: 500; padding: 5px 12px; border-radius: 999px;
+    background: rgba(255, 255, 255, .18); border: 1px solid rgba(255, 255, 255, .3);
+  }
+
+  main { max-width: 760px; margin: -56px auto 0; padding: 0 16px 40px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--outline); border-radius: 24px;
+    padding: 22px 24px; margin-bottom: 16px; box-shadow: var(--shadow);
+  }
+  .card h2 {
+    margin: 0 0 8px; font-size: 18px; font-weight: 600; color: var(--heading);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .dot {
+    width: 30px; height: 30px; border-radius: 10px; flex: none;
+    display: grid; place-items: center; color: #fff; font-size: 15px;
+  }
+  .g-cut { background: linear-gradient(135deg, var(--violet), var(--pink)); }
+  .g-rec { background: linear-gradient(135deg, var(--pink), var(--coral)); }
+  .g-mrg { background: linear-gradient(135deg, #22D3EE, #3B82F6); }
+  .g-mix { background: linear-gradient(135deg, #2ED6A1, #14B8A6); }
+  .g-cnv { background: linear-gradient(135deg, #FFB547, var(--coral)); }
+  .card p { margin: 8px 0; }
+  .card p:first-child { margin-top: 0; }
+  .card p:last-child { margin-bottom: 0; }
+  ul { margin: 8px 0; padding-left: 1.25em; }
   li { margin: 4px 0; }
+  li::marker { color: var(--violet); }
+  a { color: var(--link); text-underline-offset: 3px; }
   code {
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size: .88em;
-    background: var(--accent-soft);
-    padding: 1px 5px;
-    border-radius: 5px;
-    overflow-wrap: anywhere;
+    font: 500 12.5px/1 ui-monospace, Consolas, monospace;
+    background: rgba(255, 255, 255, .2); padding: 3px 8px; border-radius: 8px;
   }
-  .table-wrap { overflow-x: auto; margin: 10px 0; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
-  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
-  tr:last-child td { border-bottom: 0; }
-  th { font-weight: 700; background: var(--accent-soft); }
-  a { color: var(--accent); overflow-wrap: anywhere; }
-  nav { margin: 16px 0 8px; font-size: .95rem; }
-  nav a { margin-right: 12px; white-space: nowrap; display: inline-block; }
-  footer { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 16px; }
+  .hero .meta { margin-top: 16px; font-size: 13px; font-weight: 400; opacity: .92; line-height: 1.8; }
+
+  .table-wrap { overflow-x: auto; margin-top: 10px; border-radius: 16px; border: 1px solid var(--outline); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; }
+  th { background: var(--surface-high); font-weight: 600; }
+  tr + tr td { border-top: 1px solid var(--outline); }
+  td:first-child { font-weight: 500; width: 40%; }
+
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 4px 16px 32px; }
+  @media (max-width: 520px) {
+    .card { padding: 18px; border-radius: 20px; }
+    td:first-child { width: auto; }
+  }
 </style>
 </head>
 <body>
-<main>
-<header>
-<h1>Ringtone Maker: Privacy Policy</h1>
-<p class="muted">Effective date: 21 December 2026<br>Android package <code>com.ringtonemaker.ringtone_maker</code></p>
+<header class="hero">
+  <div class="icon" aria-hidden="true">
+    <svg width="40" height="40" viewBox="0 0 24 24" fill="#fff"><path d="M7 18h2V6H7v12zm4 4h2V2h-2v20zm-8-8h2v-4H3v4zm12 4h2V6h-2v12zm4-8v4h2v-4h-2z"/></svg>
+  </div>
+  <h1>Ringtone Maker</h1>
+  <p>Privacy Policy</p>
+  <div class="chips">
+    <span class="chip">Audio stays on your phone</span>
+    <span class="chip">No account</span>
+    <span class="chip">Free with ads</span>
+  </div>
+  <p class="meta">Effective date: 21 December 2026<br>Android package <code>com.ringtonemaker.ringtone_maker</code></p>
 </header>
-<p>Ringtone Maker edits your audio entirely on your device. It has no servers and no accounts. The app is free and shows ads from Google AdMob.</p>
-<h2>Your audio and files</h2>
-<p>Songs, recordings and the files you create are processed and stored only on your device. We never upload them. A file leaves the app only when you choose Share or Save to Music.</p>
-<h2>Ads (Google AdMob)</h2>
-<p>The app uses Google AdMob to show banner ads and, after you save a file, an occasional full-screen ad. To show and measure ads, the Google Mobile Ads SDK may collect and share with Google:</p>
-<ul>
-<li>device identifiers, such as the Android advertising ID</li>
-<li>your IP address and approximate location derived from it</li>
-<li>device and app information, such as model, OS version and app version</li>
-<li>ad interactions, such as views and clicks, plus diagnostic and crash data from the SDK</li>
-</ul>
-<p>Google uses this data under its own policy: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>. We do not receive it.</p>
-<p><strong>Consent.</strong> In the European Economic Area, the UK and Switzerland, the app asks for your consent (through Google's consent form) before personalised ads are shown. You can change your choice at any time in <em>Settings → Ad privacy choices</em>. You can also reset or delete your advertising ID in your phone's settings (Google → Ads, or Privacy → Ads).</p>
-<p>Internet access is used only for ads. Every editing feature works offline.</p>
-<h2>Permissions and why they are used</h2>
-<div class="table-wrap"><table>
-<thead><tr><th>Permission</th><th>Used for</th></tr></thead>
-<tbody>
-<tr><td>Music and audio (or storage on older Android)</td><td>Listing the songs on your phone so you can edit them</td></tr>
-<tr><td>Microphone</td><td>Recording audio when you press Record</td></tr>
-<tr><td>Notifications</td><td>Showing the "Recording…" notification while recording</td></tr>
-<tr><td>Modify system settings</td><td>Setting a sound as your ringtone, notification or alarm, when you choose to</td></tr>
-<tr><td>Contacts</td><td>Giving one contact their own ringtone, when you choose to. Contacts are not read or sent anywhere else</td></tr>
-<tr><td>Internet, network state, advertising ID</td><td>Loading ads from Google AdMob</td></tr>
-</tbody></table></div>
-<h2>Children</h2>
-<p>The app is not directed at children under 13 and we do not knowingly collect their data.</p>
-<h2>Changes</h2>
-<p>If this policy changes, the new version will be posted on this page with a new date.</p>
-<h2>Contact</h2>
-<p>Questions about this policy or the app: <a href="mailto:srwebgeek@gmail.com" rel="noopener">srwebgeek@gmail.com</a></p>
+
+<main>
+
+  <section class="card">
+    <p>Ringtone Maker edits your audio entirely on your device. It has no servers and no accounts. The app is free and shows ads from Google AdMob.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="dot g-cut" aria-hidden="true">♪</span>Your audio and files</h2>
+    <p>Songs, recordings and the files you create are processed and stored only on your device. We never upload them. A file leaves the app only when you choose Share or Save to Music.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="dot g-cnv" aria-hidden="true">★</span>Ads (Google AdMob)</h2>
+    <p>The app uses Google AdMob to show banner ads and, after you save a file, an occasional full-screen ad. To show and measure ads, the Google Mobile Ads SDK may collect and share with Google:</p>
+    <ul>
+      <li>device identifiers, such as the Android advertising ID</li>
+      <li>your IP address and approximate location derived from it</li>
+      <li>device and app information, such as model, OS version and app version</li>
+      <li>ad interactions, such as views and clicks, plus diagnostic and crash data from the SDK</li>
+    </ul>
+    <p>Google uses this data under its own policy: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>. We do not receive it.</p>
+    <p><strong>Consent.</strong> In the European Economic Area, the UK and Switzerland, the app asks for your consent (through Google's consent form) before personalised ads are shown. You can change your choice at any time in <em>Settings → Ad privacy choices</em>. You can also reset or delete your advertising ID in your phone's settings (Google → Ads, or Privacy → Ads).</p>
+    <p>Internet access is used only for ads. Every editing feature works offline.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="dot g-mrg" aria-hidden="true">✓</span>Permissions and why they are used</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Permission</th><th>Used for</th></tr></thead>
+      <tbody>
+        <tr><td>Music and audio (or storage on older Android)</td><td>Listing the songs on your phone so you can edit them</td></tr>
+        <tr><td>Microphone</td><td>Recording audio when you press Record</td></tr>
+        <tr><td>Notifications</td><td>Showing the "Recording…" notification while recording</td></tr>
+        <tr><td>Modify system settings</td><td>Setting a sound as your ringtone, notification or alarm, when you choose to</td></tr>
+        <tr><td>Contacts</td><td>Giving one contact their own ringtone, when you choose to. Contacts are not read or sent anywhere else</td></tr>
+        <tr><td>Internet, network state, advertising ID</td><td>Loading ads from Google AdMob</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="card">
+    <h2><span class="dot g-mix" aria-hidden="true">☺</span>Children</h2>
+    <p>The app is not directed at children under 13 and we do not knowingly collect their data.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="dot g-rec" aria-hidden="true">↻</span>Changes</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="dot g-cut" aria-hidden="true">✉</span>Contact</h2>
+    <p>Questions about this policy or the app: <a href="mailto:srwebgeek@gmail.com" rel="noopener">srwebgeek@gmail.com</a></p>
+  </section>
 </main>
+<footer>Poppins font © The Poppins Project Authors, <a href="fonts/OFL.txt">SIL Open Font License</a></footer>
 </body>
 </html>
