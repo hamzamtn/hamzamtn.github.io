@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReturnRadar Privacy Policy</title>
+<meta name="description" content="Privacy policy for the ReturnRadar app. Your orders, photos and refunds stay on your device; the free version shows ads from Google AdMob.">
+<link rel="icon" href="icon.png">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf7ff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#160b26">
+<style>
+  /* Colours, font and corner radius match the ReturnRadar app (lib/app/theme/app_palette.dart). */
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; font-display: swap; src: url("fonts/PlusJakartaSans-400.ttf") format("truetype"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; font-display: swap; src: url("fonts/PlusJakartaSans-700.ttf") format("truetype"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; font-display: swap; src: url("fonts/PlusJakartaSans-800.ttf") format("truetype"); }
+  :root {
+    color-scheme: light dark;
+    --bg-top: #fbf7ff;
+    --bg: #efe4fb;
+    --card: #ffffff;
+    --soft: #f6eefe;
+    --text: #1e1330;
+    --muted: #5b4e72;
+    --accent: #7e22ce;
+    --border: #d9c7f0;
+    --shadow: rgba(126, 34, 206, .14);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg-top: #1f1035;
+      --bg: #160b26;
+      --card: #261540;
+      --soft: #32204f;
+      --text: #f5eeff;
+      --muted: #c3b3dd;
+      --accent: #d8b4fe;
+      --border: #4a3670;
+      --shadow: rgba(0, 0, 0, .35);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg, var(--bg-top), var(--bg) 480px);
+    color: var(--text);
+    font: 16px/1.6 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 16px 16px 40px; }
+  header {
+    background: linear-gradient(135deg, #c084fc, #a855f7 45%, #6b21a8);
+    color: #ffffff;
+    border-radius: 28px;
+    padding: 24px 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 14px 30px rgba(107, 33, 168, .35);
+  }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 64px; height: 64px; border-radius: 18px; flex: none; box-shadow: 0 6px 14px rgba(30, 8, 60, .35); }
+  h1 { font-size: 1.55rem; font-weight: 800; line-height: 1.25; letter-spacing: -.02em; margin: 0 0 4px; }
+  header .muted { color: #ffffff; margin: 0; }
+  h2 { font-size: 1.15rem; font-weight: 800; letter-spacing: -.01em; margin: 0 0 8px; }
+  h3 { font-size: 1rem; font-weight: 700; margin: 20px 0 6px; }
+  .muted { color: var(--muted); font-size: .92rem; }
+  .card, .summary {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 18px;
+    margin: 14px 0;
+    scroll-margin-top: 12px;
+    box-shadow: 0 8px 22px var(--shadow);
+  }
+  .card > :last-child { margin-bottom: 0; }
+  .summary { border-left: 4px solid #a855f7; }
+  .summary p { margin: 0; font-weight: 700; }
+  ul { padding-left: 1.3em; }
+  li { margin: 4px 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .86em;
+    background: var(--soft);
+    padding: 1px 5px;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+  }
+  .table-wrap { overflow-x: auto; margin: 10px 0; border: 1px solid var(--border); border-radius: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: 0; }
+  th { font-weight: 700; background: var(--soft); }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; font-size: .9rem; }
+  nav a { color: #6b21a8; background: #ffffff; font-weight: 700; text-decoration: none; padding: 7px 14px; border-radius: 999px; }
+  a:focus-visible { outline: 3px solid #a855f7; outline-offset: 2px; }
+  footer { margin-top: 24px; text-align: center; }
+  @media (max-width: 560px) {
+    /* Stack table rows so nothing needs sideways scrolling on a phone. */
+    thead { display: none; }
+    table, tbody, tr, td { display: block; }
+    td { border-bottom: 0; padding: 4px 14px; }
+    td:first-child { padding-top: 12px; font-weight: 700; }
+    td:last-child { padding-bottom: 12px; }
+    tr { border-bottom: 1px solid var(--border); }
+    tr:last-child { border-bottom: 0; }
+    td::before { display: block; color: var(--muted); font-size: .78rem; font-weight: 700; }
+    td:nth-child(2)::before { content: var(--c2); }
+    td:nth-child(3)::before { content: var(--c3); }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <img src="icon.png" alt="" width="64" height="64">
+      <div>
+        <h1>ReturnRadar — Privacy Policy</h1>
+        <p class="muted">Effective date: 23 December 2026</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#data">Data</a>
+      <a href="#permissions">Permissions</a>
+      <a href="#photos">Photos</a>
+      <a href="#ads">Advertising</a>
+      <a href="#purchases">Purchases</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <p>This policy explains how the <strong>ReturnRadar</strong> app (Android package
+  <code>app.returnradar.return_radar</code>) handles your information. ReturnRadar helps you track
+  return deadlines and refunds for things you bought online.</p>
+
+  <div class="summary">
+    <p>The short version: everything you type or photograph in ReturnRadar stays on your phone. The
+    app has no account, no login and no server. The free version shows ads from Google AdMob; the
+    ads system is the only part of the app that sends data off your device. The Pro version shows
+    no ads.</p>
+  </div>
+
+  <section class="card" id="short">
+  <h2>1. The short version</h2>
+  <ul>
+    <li>ReturnRadar has <strong>no account</strong>, <strong>no sign-in</strong> and <strong>no server of its own</strong>. We (the developer) do not receive your orders, photos or any information about you.</li>
+    <li>Your orders, stores, prices, dates, tracking numbers and photos are saved <strong>only on your device</strong>. Reminders are scheduled on your device and work without internet.</li>
+    <li>The free version is paid for by <strong>ads</strong> from <strong>Google AdMob</strong> (Google Mobile Ads SDK). To show and measure ads, that SDK sends some data to Google, described in <a href="#ads">section 5</a>.</li>
+    <li><strong>ReturnRadar Pro</strong> shows no ads and does not start the ads SDK.</li>
+    <li>There is no analytics and no crash-reporting tool of our own in the app.</li>
+  </ul>
+  </section>
+
+  <section class="card" id="data">
+  <h2>2. Information we collect</h2>
+  <p><strong>We, the developer, do not collect any personal information.</strong> We have no server and receive no data from the app.</p>
+  <p>What the app keeps <strong>on your device only</strong>:</p>
+  <div class="table-wrap">
+    <table style="--c2:'Why';--c3:'Where it stays'">
+      <thead><tr><th>What</th><th>Why</th><th>Where it stays</th></tr></thead>
+      <tbody>
+        <tr><td>Orders: store, item, price, currency, order and delivery dates, return-by date, status</td><td>To show how many days you have left and to remind you</td><td>Inside the app's private storage on your device</td></tr>
+        <tr><td>Returns and refunds: return method, drop-off date, tracking number, expected refund date, amount received</td><td>To follow a return until the money is back and show any shortfall</td><td>Inside the app's private storage on your device</td></tr>
+        <tr><td>Stores, your default return window for each, and your own policy notes</td><td>To fill in the return window when you add an order</td><td>Inside the app's private storage on your device</td></tr>
+        <tr><td>Photos you add: items, packaging, receipts, return labels or QR codes</td><td>So you have proof and the label at hand</td><td>Inside the app's private storage on your device</td></tr>
+        <tr><td>Your settings (language, theme, currency, reminders, Pro status)</td><td>To remember your choices</td><td>Inside the app's private storage on your device</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>This data is never uploaded by the app. We cannot see, copy or recover it.</p>
+
+  <h3>Backups and exports</h3>
+  <ul>
+    <li>A <strong>backup</strong> is a ZIP file that the app creates only when you ask. You choose where to save it or which app to share it with. The file is <strong>not encrypted</strong>, so keep it somewhere safe.</li>
+    <li>A <strong>CSV export</strong> (Pro) is created only when you ask and goes only where you choose.</li>
+    <li>What another app or cloud service does with a file you share to it is covered by that service's own privacy policy.</li>
+  </ul>
+
+  <h3>Deleting your data</h3>
+  <p>Delete single orders or stores inside the app, or remove everything by clearing the app's
+  storage or uninstalling it. Because we hold nothing, there is nothing else to delete.</p>
+  </section>
+
+  <section class="card" id="permissions">
+  <h2>3. Permissions and why we need them</h2>
+  <p>ReturnRadar asks for a permission only the first time you use the feature that needs it.</p>
+  <div class="table-wrap">
+    <table style="--c2:'When';--c3:'Why'">
+      <thead><tr><th>Permission</th><th>When</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>)</td><td>The first time you save an order</td><td>To remind you 7, 3 and 1 day before a return window closes, and when an expected refund has not arrived. You can turn reminders off in Settings.</td></tr>
+        <tr><td><strong>Exact alarms</strong> and <strong>run at startup</strong> (<code>SCHEDULE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>)</td><td>Automatically</td><td>So reminders arrive on time and are set again after the phone restarts.</td></tr>
+        <tr><td><strong>Camera</strong></td><td>Only when you choose to take a photo</td><td>To photograph an item, a receipt or a return label. Asked for by your phone's camera screen.</td></tr>
+        <tr><td><strong>Internet</strong> and <strong>network state</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>All versions</td><td>Used only for ads, the ad consent form and purchases through Google Play. Your orders and photos are never sent over the internet.</td></tr>
+        <tr><td><strong>Advertising ID</strong> (<code>com.google.android.gms.permission.AD_ID</code>)</td><td>Android 13 and newer</td><td>Added by the Google Mobile Ads SDK so it can read your device's advertising ID (see <a href="#ads">section 5</a>). You can reset or delete it in your phone's settings.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>ReturnRadar does <strong>not</strong> request access to your contacts, precise location,
+  microphone, phone, SMS or your whole photo library. Pictures are chosen one at a time through
+  your phone's own picker.</p>
+  </section>
+
+  <section class="card" id="photos">
+  <h2>4. Photos, shared screenshots and text recognition</h2>
+  <ul>
+    <li>The camera is used only when you choose to take a photo, and a picture is read only when you choose it or share it to ReturnRadar from another app.</li>
+    <li>When you add an order from a receipt photo or screenshot (Pro), the text is read <strong>on your device</strong> by Google ML Kit. The picture and the text found in it are <strong>not uploaded</strong>.</li>
+    <li>ML Kit may send Google technical usage and performance data about the feature (not the picture or its text). See the <a href="https://developers.google.com/ml-kit/terms" rel="noopener">ML Kit terms</a>.</li>
+    <li>Your photos are never shared with the ads SDK.</li>
+  </ul>
+  </section>
+
+  <section class="card" id="ads">
+  <h2>5. Advertising (Google AdMob)</h2>
+  <p>The free version of ReturnRadar shows ads: a small banner at the bottom of the Radar, Refunds
+  and Stores tabs and, sometimes, a full-screen ad after you record a refund. Ads never appear
+  while you are entering data, and never on the Settings or Pro screens. Ads are served by
+  <strong>Google AdMob</strong>, using the <strong>Google Mobile Ads SDK</strong>.</p>
+  <p><strong>What the ads SDK collects.</strong> To show ads, measure them and prevent fraud, the Google
+  Mobile Ads SDK may collect and send to Google:</p>
+  <ul>
+    <li><strong>Device or other identifiers</strong>, such as your device's advertising ID;</li>
+    <li><strong>App interactions and diagnostics</strong>, such as ad views and taps, app launches, and performance and crash information related to ads;</li>
+    <li>your <strong>IP address</strong>, from which an <strong>approximate location</strong> (for example your country or city) may be estimated.</li>
+  </ul>
+  <p>This data is used for <strong>advertising and marketing, analytics, and fraud prevention and
+  security</strong>, and is sent <strong>encrypted</strong> (HTTPS). Google processes it under its own policies:</p>
+  <ul>
+    <li><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a></li>
+    <li><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
+  </ul>
+  <p>The ads SDK does <strong>not</strong> receive your orders, prices, tracking numbers or photos.</p>
+
+  <h3>Consent (EEA, UK and Switzerland)</h3>
+  <p>If you are in the European Economic Area, the United Kingdom or Switzerland, ReturnRadar shows
+  Google's consent form (Google User Messaging Platform) before any ad is requested. You can allow
+  personalized ads or refuse; if you refuse, you may still see <strong>non-personalized ads</strong>,
+  which are based on general context (such as the app and your approximate location) rather than
+  your interests. Where Google's consent rules require it, the app's <strong>Settings</strong>
+  screen shows an <strong>Ad privacy choices</strong> entry, where you can review or change your
+  choice at any time.</p>
+
+  <h3>How to opt out of personalized ads</h3>
+  <ul>
+    <li>Open <strong>Settings ▸ Google ▸ Ads</strong> (on some phones <strong>Settings ▸ Privacy ▸ Ads</strong>) and choose <strong>Delete advertising ID</strong> (or <strong>Reset advertising ID</strong> / <strong>Opt out of Ads Personalization</strong> on older versions).</li>
+    <li>Anyone can also manage Google ad settings at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a>.</li>
+    <li>Buying <strong>ReturnRadar Pro</strong> removes ads completely.</li>
+  </ul>
+  <p><strong>Without internet</strong> the app keeps working fully; it simply shows no ads.</p>
+  </section>
+
+  <section class="card" id="purchases">
+  <h2>6. Purchases</h2>
+  <p>ReturnRadar Pro (a monthly subscription or a one-time lifetime purchase) is bought through
+  <strong>Google Play</strong>. Google handles the payment under its own
+  <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a>. We do not receive
+  your name, card or billing details. The app only stores, on your device, whether Pro is active.</p>
+  </section>
+
+  <section class="card" id="children">
+  <h2>7. Children</h2>
+  <p>ReturnRadar is a general utility app and is <strong>not directed at children under 13</strong>
+  (or the minimum age in your country). We do not knowingly collect personal information from
+  children. If you believe a child has used the app and you want to make sure no advertising data
+  is linked to them, reset the device's advertising ID as described in
+  <a href="#ads">section 5</a>, or contact us.</p>
+  </section>
+
+  <section class="card" id="security">
+  <h2>8. Security</h2>
+  <p>Your orders and photos never leave your device unless you export them, so they are protected
+  by your device's own security (screen lock, encryption). Data sent by the ads SDK is encrypted in
+  transit. Backup files you create are not encrypted; store them somewhere you trust.</p>
+  </section>
+
+  <section class="card" id="changes">
+  <h2>9. Changes to this policy</h2>
+  <p>If we change this policy, we will update this page and the <strong>Effective date</strong>
+  above. If a future version of the app collected new kinds of data, we would say so clearly here
+  and in the app store listing <strong>before</strong> that version is released.</p>
+  </section>
+
+  <section class="card" id="contact">
+  <h2>10. Contact</h2>
+  <p>Questions about this policy or the app:</p>
+  <p><strong>Email:</strong> <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+  </section>
+
+  <footer class="muted">
+    <p>ReturnRadar · Effective 23 December 2026</p>
+  </footer>
+</main>
+</body>
+</html>
