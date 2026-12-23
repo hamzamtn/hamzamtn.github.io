@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeKeep: Privacy Policy</title>
+<meta name="description" content="Privacy policy for the HomeKeep home maintenance planner app.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#E11D48" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1F1215" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png">
+<style>
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; font-display: swap; src: url(fonts/PlusJakartaSans-700.ttf) format("truetype"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; font-display: swap; src: url(fonts/PlusJakartaSans-800.ttf) format("truetype"); }
+
+  /* Colours from the app theme: warm paper with white clay cards, deep wine in dark mode. */
+  :root {
+    --rose: #F43F5E; --fill-start: #E11D48; --fill-end: #BE123C;
+    --bg: #FBF3F1; --bg-alt: #F6E7E6; --surface: #FFFFFF; --border: rgba(112, 26, 43, .1);
+    --text: #1F1215; --muted: #6A5459; --heading: #BE123C; --link: #BE123C;
+    --shadow: 0 2px 4px rgba(91, 19, 34, .08), 0 14px 32px rgba(91, 19, 34, .08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1F1215; --bg-alt: #160B0E; --surface: #2B1A1F; --border: rgba(255, 255, 255, .1);
+      --text: #FBEFF0; --muted: #C9B4B9; --heading: #FDA4AF; --link: #FDA4AF;
+      --shadow: 0 14px 32px rgba(0, 0, 0, .35);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 400 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  h1, h2, th { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+
+  .hero {
+    background: linear-gradient(135deg, #FB5F7A, var(--fill-start) 55%, var(--fill-end));
+    color: #fff; padding: 44px 20px 88px; text-align: center;
+  }
+  .hero img {
+    width: 84px; height: 84px; border-radius: 22px; display: block; margin: 0 auto 16px;
+    border: 1px solid rgba(255, 255, 255, .45);
+    box-shadow: 0 2px 4px rgba(91, 19, 34, .25), 0 16px 34px rgba(91, 19, 34, .35);
+  }
+  .hero h1 { margin: 0; font-size: clamp(25px, 5vw, 33px); font-weight: 800; line-height: 1.2; }
+  .hero p { margin: 6px 0 0; }
+  .chips { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .chip {
+    font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px;
+    background: rgba(255, 255, 255, .2); border: 1px solid rgba(255, 255, 255, .4);
+  }
+
+  main { max-width: 760px; margin: -58px auto 0; padding: 0 16px 40px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
+    padding: 22px 24px; margin-bottom: 16px; box-shadow: var(--shadow);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 19px; font-weight: 700; color: var(--heading); }
+  .card p { margin: 8px 0; }
+  .card > :last-child { margin-bottom: 0; }
+  ul { margin: 8px 0; padding-left: 1.25em; }
+  li { margin: 5px 0; }
+  li::marker { color: var(--rose); }
+  a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+  .table-wrap { overflow-x: auto; margin-top: 10px; border-radius: 16px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: 0; }
+  th { background: var(--bg-alt); font-weight: 700; }
+
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 8px 16px 40px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="icon.png" alt="" width="84" height="84">
+  <h1>HomeKeep privacy policy</h1>
+  <p>Home maintenance planner</p>
+  <div class="chips">
+    <span class="chip">Your data stays on your phone</span>
+    <span class="chip">No account</span>
+    <span class="chip">Works offline</span>
+  </div>
+  <p>Last updated: 23 December 2026</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Short version</h2>
+    <p>HomeKeep is a home maintenance planner. This policy explains what the app does with your information.</p>
+    <ul>
+      <li>Everything you enter in HomeKeep is stored only on your phone.</li>
+      <li>HomeKeep has no account, no sign-in and no server of its own. We cannot see your data.</li>
+      <li>The free plan shows ads from Google AdMob. The ads software collects some device data, as described below. HomeKeep Pro has no ads.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Data you enter</h2>
+    <p>Homes, areas, tasks, completion history, costs, notes, appliances (model, serial number, purchase date), contacts for tradespeople (name, trade, phone number) and photos are saved in the app's private storage on your phone. They are never uploaded by HomeKeep.</p>
+    <p>This data leaves your phone only when you choose to:</p>
+    <ul>
+      <li><strong>Export a backup</strong>: creates a ZIP file that you save wherever you choose.</li>
+      <li><strong>Share the home history PDF</strong>: creates a PDF that you send through an app that you choose.</li>
+    </ul>
+    <p>Uninstalling the app, or clearing its storage, deletes all of this data. There is nothing to delete anywhere else.</p>
+  </section>
+
+  <section class="card">
+    <h2>Permissions</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Permission</th><th>When it is asked</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Notifications</td><td>When you turn on reminders</td><td>To remind you on the day a task is due</td></tr>
+          <tr><td>Alarms and reminders, run at startup</td><td>With reminders</td><td>So reminders arrive on time and are set again after the phone restarts</td></tr>
+          <tr><td>Camera or photo library</td><td>When you add a photo (Pro)</td><td>To attach a photo to a task or appliance. Photos stay on your phone.</td></tr>
+          <tr><td>Internet</td><td>Free plan and purchases</td><td>Only for ads and for the store. The app itself works offline.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Advertising (free plan only)</h2>
+    <p>The free plan shows ads using Google AdMob (Google Mobile Ads SDK). To show and measure ads, Google may collect and use your device's advertising ID, IP address (which shows approximate location), device and app information, and how you interact with ads. HomeKeep does not give Google anything you entered in the app.</p>
+    <ul>
+      <li>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
+      <li>You can reset or delete your advertising ID, or turn off ad personalisation, in your phone's settings under Google &gt; Ads.</li>
+    </ul>
+    <p>Ads are not shown while you are entering data, in Settings, or on the upgrade screen. Buying HomeKeep Pro removes ads.</p>
+  </section>
+
+  <section class="card">
+    <h2>Purchases</h2>
+    <p>HomeKeep Pro is bought through Google Play (or the App Store on iPhone). The store handles the payment. HomeKeep receives only whether the purchase is valid, never your card or billing details.</p>
+  </section>
+
+  <section class="card">
+    <h2>Analytics and crash reports</h2>
+    <p>HomeKeep contains no analytics and no crash-reporting service.</p>
+  </section>
+
+  <section class="card">
+    <h2>Children</h2>
+    <p>HomeKeep is made for adults who look after a home. It is not directed at children.</p>
+  </section>
+
+  <section class="card">
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published at this address with a new date.</p>
+  </section>
+
+  <section class="card" id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this policy or the app:</p>
+    <p><strong>Email:</strong> <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+  </section>
+</main>
+
+<footer><a href="/">All apps</a></footer>
+
+</body>
+</html>
