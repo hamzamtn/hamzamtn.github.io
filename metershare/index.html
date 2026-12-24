@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MeterShare: Privacy Policy</title>
+<meta name="description" content="Privacy policy for MeterShare, the app that splits a shared electricity, gas or water bill between tenants by sub-meter.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#06B6D4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111827" media="(prefers-color-scheme: dark)">
+<style>
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; font-display: swap; src: url(fonts/PlusJakartaSans-700.ttf) format("truetype"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; font-display: swap; src: url(fonts/PlusJakartaSans-800.ttf) format("truetype"); }
+
+  /* Colours from the app theme. Light: cool paper (#F3F6FA) with white glass cards and cyan.
+     Dark: deep navy (#111827) with slate glass cards and cyan. */
+  :root {
+    --cyan: #06B6D4; --cyan-deep: #0E7490;
+    --bg: #F3F6FA; --bg-alt: #DDF4F9; --surface: #FFFFFF; --border: rgba(17, 24, 39, .12);
+    --text: #111827; --muted: #4B5563; --heading: #0E7490; --link: #0E7490;
+    --hero-start: #0B2A36; --hero-end: #111827;
+    --shadow: 0 2px 4px rgba(15, 23, 42, .07), 0 14px 32px rgba(15, 23, 42, .09);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111827; --bg-alt: #0B2A36; --surface: #1A2333; --border: rgba(255, 255, 255, .1);
+      --text: #F1F5F9; --muted: #A7B4C6; --heading: #22D3EE; --link: #22D3EE;
+      --hero-start: #0B2A36; --hero-end: #0A0F1A;
+      --shadow: 0 14px 32px rgba(0, 0, 0, .45);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 400 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  h1, h2, th { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+
+  .hero {
+    background: linear-gradient(160deg, var(--hero-start), var(--hero-end));
+    color: #fff; padding: 44px 20px 88px; text-align: center;
+    border-bottom: 3px solid var(--cyan);
+  }
+  .hero svg { width: 88px; height: 88px; display: block; margin: 0 auto 16px; filter: drop-shadow(0 12px 22px rgba(0, 0, 0, .45)); }
+  .hero h1 { margin: 0; font-size: clamp(25px, 5vw, 33px); font-weight: 800; line-height: 1.2; }
+  .hero p { margin: 6px 0 0; color: #E2E8F0; }
+  .chips { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .chip {
+    font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; color: #A5F3FC;
+    background: rgba(6, 182, 212, .16); border: 1px solid rgba(6, 182, 212, .5);
+  }
+
+  main { max-width: 760px; margin: -58px auto 0; padding: 0 16px 40px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
+    padding: 22px 24px; margin-bottom: 16px; box-shadow: var(--shadow);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 19px; font-weight: 700; color: var(--heading); }
+  .card p { margin: 8px 0; }
+  .card > :last-child { margin-bottom: 0; }
+  ul { margin: 8px 0; padding-left: 1.25em; }
+  li { margin: 5px 0; }
+  li::marker { color: var(--cyan-deep); }
+  a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+  .table-wrap { overflow-x: auto; margin-top: 10px; border-radius: 16px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: 0; }
+  th { background: var(--bg-alt); font-weight: 700; }
+
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 8px 16px 40px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <!-- The app's signature element: a building whose floors fill like tanks with each unit's share. -->
+  <svg viewBox="0 0 96 96" role="img" aria-label="MeterShare building">
+    <defs>
+      <linearGradient id="front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F1F5F9"/><stop offset="1" stop-color="#CBD5E1"/></linearGradient>
+      <linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B6C2D1"/><stop offset="1" stop-color="#8E9BAE"/></linearGradient>
+      <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#67E8F9"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+    </defs>
+    <!-- top -->
+    <polygon points="14,20 62,26 82,16 36,11" fill="#F8FAFC"/>
+    <!-- three floors: front face, side face, then the liquid in each -->
+    <polygon points="14,20 62,26 62,45 14,39" fill="url(#front)"/>
+    <polygon points="62,26 82,16 82,35 62,45" fill="url(#side)"/>
+    <polygon points="14,34 62,40 62,45 14,39" fill="url(#liquid)"/>
+    <polygon points="62,40 82,30 82,35 62,45" fill="#0E7490"/>
+
+    <polygon points="14,41 62,47 62,66 14,60" fill="url(#front)"/>
+    <polygon points="62,47 82,37 82,56 62,66" fill="url(#side)"/>
+    <polygon points="14,51 62,57 62,66 14,60" fill="url(#liquid)"/>
+    <polygon points="62,57 82,47 82,56 62,66" fill="#0E7490"/>
+
+    <polygon points="14,62 62,68 62,87 14,81" fill="url(#front)"/>
+    <polygon points="62,68 82,58 82,77 62,87" fill="url(#side)"/>
+    <polygon points="14,68 62,74 62,87 14,81" fill="url(#liquid)"/>
+    <polygon points="62,74 82,64 82,77 62,87" fill="#0E7490"/>
+  </svg>
+  <h1>MeterShare privacy policy</h1>
+  <p>Split one electricity, gas or water bill between tenants by sub-meter</p>
+  <div class="chips">
+    <span class="chip">Your data stays on your phone</span>
+    <span class="chip">No account</span>
+    <span class="chip">Works offline</span>
+  </div>
+  <p>Last updated: 24 December 2026</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Short version</h2>
+    <p>MeterShare splits a shared electricity, gas or water bill between the units of a property and makes a slip for each tenant. This policy explains what the app does with your information.</p>
+    <ul>
+      <li>Everything you enter in MeterShare is stored only on your phone.</li>
+      <li>MeterShare has no account, no sign-in and no server of its own. We cannot see your properties, tenants, readings or bills.</li>
+      <li>The free version shows ads from Google AdMob. The ads software collects some device data, as described below. MeterShare Pro has no ads.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Data you enter</h2>
+    <p>Property and unit names, tenant names and phone numbers, meter readings, bill amounts, each unit's share, payments, photos of meter readings and your settings are saved in the app's private storage on your phone. They are not sent to us or to anyone else.</p>
+    <p>This data leaves your phone only when you choose to:</p>
+    <ul>
+      <li><strong>Share a slip</strong>: creates an image or PDF of one tenant's slip and hands it to an app that you choose, for example WhatsApp.</li>
+      <li><strong>Export a ledger as CSV</strong>: creates a file that you save or send through an app that you choose.</li>
+      <li><strong>Create a backup</strong>: creates a ZIP file that you save wherever you choose. The file is not encrypted, so keep it somewhere safe.</li>
+    </ul>
+    <p>What happens to a file after you share it is covered by the policy of the app you sent it with.</p>
+    <p>Deleting a property, unit or bill in the app removes it. Uninstalling the app, or clearing its storage, deletes all of the data. There is nothing to delete anywhere else.</p>
+  </section>
+
+  <section class="card">
+    <h2>Tenant details</h2>
+    <p>If you enter a tenant's name or phone number, it is kept only on your phone and appears only on the slips and exports that you create. MeterShare does not contact tenants and does not read your phone's contacts.</p>
+  </section>
+
+  <section class="card">
+    <h2>Meter photos</h2>
+    <p>When you photograph a meter reading, the picture is saved in the app's private storage on your phone and shown with that reading. It is not uploaded. It is included in a backup file if you create one.</p>
+  </section>
+
+  <section class="card">
+    <h2>Bill splits</h2>
+    <p>MeterShare works out each share from the bill amount and readings that you enter. It is not connected to any electricity, gas or water company and does not look up your account or your bill. A slip is not an official bill.</p>
+  </section>
+
+  <section class="card">
+    <h2>Permissions</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Permission</th><th>When it is asked</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Notifications</td><td>When you turn on the monthly reading reminder</td><td>To remind you once a month to note the meter readings</td></tr>
+          <tr><td>Run at startup</td><td>With the reminder</td><td>So the reminder is set again after the phone restarts</td></tr>
+          <tr><td>Camera</td><td>When you take a photo of a meter reading</td><td>To keep the photo as proof of the reading. Photos stay on your phone.</td></tr>
+          <tr><td>Internet</td><td>Free version and purchases</td><td>Only for ads and for the store. The app itself works offline.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Advertising (free version only)</h2>
+    <p>The free version shows ads using Google AdMob (Google Mobile Ads SDK). To show and measure ads, Google may collect and use your device's advertising ID, IP address (which shows approximate location), device and app information, and how you interact with ads.</p>
+    <ul>
+      <li>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
+      <li>You can reset or delete your advertising ID, or turn off ad personalisation, in your phone's settings under Google &gt; Ads.</li>
+    </ul>
+    <p>Ads are never shown while you enter a bill or a reading. Your tenants, readings, bills and photos are never given to the ads software. Buying MeterShare Pro removes ads.</p>
+  </section>
+
+  <section class="card">
+    <h2>Purchases</h2>
+    <p>MeterShare Pro is a one-time purchase made through Google Play (or the App Store on iPhone). The store handles the payment. MeterShare receives only whether you own Pro, never your card or billing details.</p>
+  </section>
+
+  <section class="card">
+    <h2>Analytics and crash reports</h2>
+    <p>MeterShare contains no analytics and no crash-reporting service.</p>
+  </section>
+
+  <section class="card">
+    <h2>Children</h2>
+    <p>MeterShare is made for landlords and tenants who share a utility bill. It is not directed at children.</p>
+  </section>
+
+  <section class="card">
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published at this address with a new date.</p>
+  </section>
+
+  <section class="card" id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this policy or the app:</p>
+    <p><strong>Email:</strong> <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+  </section>
+</main>
+
+<footer><a href="/">All apps</a></footer>
+
+</body>
+</html>
