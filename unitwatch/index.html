@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UnitWatch: Privacy Policy</title>
+<meta name="description" content="Privacy policy for UnitWatch, the electricity meter log, bill estimator and slab alert.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F59E0B" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F172A" media="(prefers-color-scheme: dark)">
+<style>
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; font-display: swap; src: url(fonts/PlusJakartaSans-700.ttf) format("truetype"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; font-display: swap; src: url(fonts/PlusJakartaSans-800.ttf) format("truetype"); }
+
+  /* Colours from the app theme. Light: cool paper with white glass cards and amber.
+     Dark: deep navy (#0F172A) with slate glass cards and amber. */
+  :root {
+    --amber: #F59E0B; --amber-deep: #D97706;
+    --bg: #F1F5F9; --bg-alt: #E2E8F0; --surface: #FFFFFF; --border: rgba(15, 23, 42, .12);
+    --text: #0F172A; --muted: #475569; --heading: #92400E; --link: #92400E;
+    --hero-start: #1E293B; --hero-end: #0F172A;
+    --shadow: 0 2px 4px rgba(15, 23, 42, .07), 0 14px 32px rgba(15, 23, 42, .09);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F172A; --bg-alt: #0B1120; --surface: #1E293B; --border: rgba(255, 255, 255, .1);
+      --text: #F1F5F9; --muted: #A8B3C4; --heading: #FBBF24; --link: #FBBF24;
+      --hero-start: #1E293B; --hero-end: #060B18;
+      --shadow: 0 14px 32px rgba(0, 0, 0, .45);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 400 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  h1, h2, th { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+
+  .hero {
+    background: linear-gradient(160deg, var(--hero-start), var(--hero-end));
+    color: #fff; padding: 44px 20px 88px; text-align: center;
+    border-bottom: 3px solid var(--amber);
+  }
+  .hero svg { width: 88px; height: 88px; display: block; margin: 0 auto 16px; filter: drop-shadow(0 12px 22px rgba(0, 0, 0, .45)); }
+  .hero h1 { margin: 0; font-size: clamp(25px, 5vw, 33px); font-weight: 800; line-height: 1.2; }
+  .hero p { margin: 6px 0 0; color: #E2E8F0; }
+  .chips { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .chip {
+    font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; color: #FDE68A;
+    background: rgba(245, 158, 11, .16); border: 1px solid rgba(245, 158, 11, .5);
+  }
+
+  main { max-width: 760px; margin: -58px auto 0; padding: 0 16px 40px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
+    padding: 22px 24px; margin-bottom: 16px; box-shadow: var(--shadow);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 19px; font-weight: 700; color: var(--heading); }
+  .card p { margin: 8px 0; }
+  .card > :last-child { margin-bottom: 0; }
+  ul { margin: 8px 0; padding-left: 1.25em; }
+  li { margin: 5px 0; }
+  li::marker { color: var(--amber-deep); }
+  a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+  .table-wrap { overflow-x: auto; margin-top: 10px; border-radius: 16px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: 0; }
+  th { background: var(--bg-alt); font-weight: 700; }
+
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 8px 16px 40px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <!-- The app's signature element: an electricity meter with a spinning disc. -->
+  <svg viewBox="0 0 96 96" role="img" aria-label="UnitWatch meter">
+    <defs>
+      <linearGradient id="case" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8FAFC"/><stop offset="1" stop-color="#94A3B8"/></linearGradient>
+      <linearGradient id="disc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D97706"/><stop offset=".5" stop-color="#FCD34D"/><stop offset="1" stop-color="#D97706"/></linearGradient>
+    </defs>
+    <rect x="8" y="8" width="80" height="80" rx="22" fill="url(#case)"/>
+    <rect x="18" y="22" width="60" height="24" rx="6" fill="#0F172A"/>
+    <g fill="#F8FAFC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" text-anchor="middle">
+      <text x="29" y="40">0</text><text x="42" y="40">4</text><text x="55" y="40">2</text>
+    </g>
+    <rect x="61" y="26" width="13" height="16" rx="3" fill="#F59E0B"/>
+    <text x="67.5" y="40" fill="#0F172A" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" text-anchor="middle">7</text>
+    <ellipse cx="48" cy="64" rx="26" ry="6" fill="url(#disc)"/>
+    <rect x="44" y="60" width="8" height="3" rx="1.5" fill="#0F172A"/>
+  </svg>
+  <h1>UnitWatch privacy policy</h1>
+  <p>Electricity meter log, bill estimator and slab alert</p>
+  <div class="chips">
+    <span class="chip">Your data stays on your phone</span>
+    <span class="chip">No account</span>
+    <span class="chip">Works offline</span>
+  </div>
+  <p>Last updated: 24 December 2026</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Short version</h2>
+    <p>UnitWatch helps you log your electricity meter, estimate your bill and stay under a tariff slab. This policy explains what the app does with your information.</p>
+    <ul>
+      <li>Everything you enter in UnitWatch is stored only on your phone.</li>
+      <li>UnitWatch has no account, no sign-in and no server of its own. We cannot see your readings or bills.</li>
+      <li>The free version shows ads from Google AdMob. The ads software collects some device data, as described below. UnitWatch Pro has no ads.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Data you enter</h2>
+    <p>Meter names and reference numbers, meter readings with their dates, photos of your meter, your billing day, tariff rates and charges, and your reminder and limit settings are saved in the app's private storage on your phone. They are not sent to us or to anyone else.</p>
+    <p>This data leaves your phone only when you choose to:</p>
+    <ul>
+      <li><strong>Export readings as PDF or CSV</strong>: creates a file that you save or send through an app that you choose, for example WhatsApp or email.</li>
+      <li><strong>Create a backup</strong>: creates a ZIP file that you save wherever you choose. The file is not encrypted, so keep it somewhere safe.</li>
+    </ul>
+    <p>Deleting a meter removes its readings. Uninstalling the app, or clearing its storage, deletes all of the data. There is nothing to delete anywhere else.</p>
+  </section>
+
+  <section class="card">
+    <h2>Meter scan and photos</h2>
+    <p>When you scan the meter with the camera, the digits are read on your phone. The picture is not uploaded. If you keep a photo with a reading, it is saved in the app's private storage on your phone.</p>
+  </section>
+
+  <section class="card">
+    <h2>Bill estimates</h2>
+    <p>UnitWatch works out estimates from the readings and the tariff rates that you enter. It is not connected to your electricity company and does not look up your account or your bill. An estimate is not an official bill.</p>
+  </section>
+
+  <section class="card">
+    <h2>Permissions</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Permission</th><th>When it is asked</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Notifications</td><td>When you turn on the daily reminder</td><td>To remind you to read your meter and to warn you before you cross a slab</td></tr>
+          <tr><td>Alarms and reminders, run at startup</td><td>With reminders</td><td>So reminders arrive on time and are set again after the phone restarts</td></tr>
+          <tr><td>Camera</td><td>When you scan the meter or take a photo of it</td><td>To read the digits and keep the photo as proof. Photos stay on your phone.</td></tr>
+          <tr><td>Internet</td><td>Free version and purchases</td><td>Only for ads and for the store. The app itself works offline.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Advertising (free version only)</h2>
+    <p>The free version shows ads using Google AdMob (Google Mobile Ads SDK). To show and measure ads, Google may collect and use your device's advertising ID, IP address (which shows approximate location), device and app information, and how you interact with ads. Where the law requires it, you are asked for consent before any ad is loaded.</p>
+    <ul>
+      <li>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
+      <li>You can reset or delete your advertising ID, or turn off ad personalisation, in your phone's settings under Google &gt; Ads.</li>
+    </ul>
+    <p>Ads are never shown while you enter a reading. Your readings, bills and photos are never given to the ads software. Buying UnitWatch Pro removes ads.</p>
+  </section>
+
+  <section class="card">
+    <h2>Purchases</h2>
+    <p>UnitWatch Pro is bought through Google Play (or the App Store on iPhone). The store handles the payment. UnitWatch receives only whether you own Pro, never your card or billing details.</p>
+  </section>
+
+  <section class="card">
+    <h2>Analytics and crash reports</h2>
+    <p>UnitWatch contains no analytics and no crash-reporting service.</p>
+  </section>
+
+  <section class="card">
+    <h2>Children</h2>
+    <p>UnitWatch is made for adults who pay an electricity bill. It is not directed at children.</p>
+  </section>
+
+  <section class="card">
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published at this address with a new date.</p>
+  </section>
+
+  <section class="card" id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this policy or the app:</p>
+    <p><strong>Email:</strong> <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+  </section>
+</main>
+
+<footer><a href="/">All apps</a></footer>
+
+</body>
+</html>
