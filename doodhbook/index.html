@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DoodhBook: Privacy Policy</title>
+<meta name="description" content="Privacy policy for DoodhBook, the offline milk diary and delivery bill app.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0284C7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141A3D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png">
+<style>
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; font-display: swap; src: url(fonts/PlusJakartaSans-700.ttf) format("truetype"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; font-display: swap; src: url(fonts/PlusJakartaSans-800.ttf) format("truetype"); }
+
+  /* Colours from lib/app/theme/app_colors.dart. Light: pale blue-grey with white
+     cards and sky blue. Dark: night indigo with light sky. */
+  :root {
+    --sky: #38BDF8; --sky-deep: #0284C7;
+    --bg: #F2F5FC; --bg-end: #E9EEF9; --surface: #FFFFFF; --border: #C6D0E4;
+    --text: #0F172A; --muted: #475569; --heading: #0369A1; --link: #0369A1;
+    --hero-start: #0369A1; --hero-end: #0C4A6E;
+    --shadow: 0 2px 4px rgba(30, 42, 94, .08), 0 14px 32px rgba(30, 42, 94, .12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141A3D; --bg-end: #090C1E; --surface: #1F2754; --border: #3A4580;
+      --text: #F5F7FF; --muted: #C7D2FE; --heading: #7DD3FC; --link: #7DD3FC;
+      --hero-start: #0C4A6E; --hero-end: #1E3A8A;
+      --shadow: 0 14px 32px rgba(3, 4, 22, .55);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: linear-gradient(var(--bg), var(--bg-end)) fixed; color: var(--text);
+    font: 400 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  h1, h2 { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+
+  .hero {
+    background: linear-gradient(160deg, var(--hero-start), var(--hero-end));
+    color: #fff; padding: 44px 20px 88px; text-align: center;
+    border-bottom: 3px solid var(--sky);
+  }
+  .hero img { width: 88px; height: 88px; border-radius: 22px; display: block; margin: 0 auto 16px; filter: drop-shadow(0 12px 22px rgba(0, 0, 0, .45)); }
+  .hero h1 { margin: 0; font-size: clamp(25px, 5vw, 33px); font-weight: 800; line-height: 1.2; }
+  .hero p { margin: 6px 0 0; color: #E0F2FE; }
+  .chips { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .chip {
+    font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; color: #E0F2FE;
+    background: rgba(56, 189, 248, .18); border: 1px solid rgba(125, 211, 252, .55);
+  }
+
+  main { max-width: 760px; margin: -58px auto 0; padding: 0 16px 40px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
+    padding: 22px 24px; margin-bottom: 16px; box-shadow: var(--shadow);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 19px; font-weight: 700; color: var(--heading); }
+  .card p { margin: 8px 0; }
+  .card > :last-child { margin-bottom: 0; }
+  ul { margin: 8px 0; padding-left: 1.25em; }
+  li { margin: 5px 0; }
+  li::marker { color: var(--sky-deep); }
+  a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 8px 16px 40px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="icon.png" alt="" width="88" height="88">
+  <h1>DoodhBook privacy policy</h1>
+  <p>Milk diary and delivery bills</p>
+  <div class="chips">
+    <span class="chip">Your records stay on your phone</span>
+    <span class="chip">No account</span>
+    <span class="chip">Works offline</span>
+  </div>
+  <p>Last updated: 26 December 2026</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Short version</h2>
+    <p>What you enter in DoodhBook is stored only on your phone. DoodhBook has no account, no sign-in and no server of its own, so we cannot see your records.</p>
+    <p>The free version can show ads from Google AdMob, which collects some device data as described below. DoodhBook Pro has no ads.</p>
+  </section>
+  <section class="card">
+    <h2>Data you enter</h2>
+    <p>Names and phone numbers of suppliers or customers, deliveries, rates, payments and notes are saved in the app's private storage on your phone. They are not sent to us.</p>
+    <p>This data leaves your phone only when you choose to share a bill, a payment reminder, a CSV file or a backup through an app you pick, for example WhatsApp. Backup and CSV files are not encrypted, so keep them somewhere safe.</p>
+  </section>
+  <section class="card">
+    <h2>Other people's details</h2>
+    <p>You type in the names and phone numbers of the people you deal with. DoodhBook does not read your contacts and never messages anyone by itself: you press send in the other app.</p>
+  </section>
+  <section class="card">
+    <h2>Permissions</h2>
+    <p><strong>Notifications:</strong> asked for only when you turn on the daily reminder. The app also restarts that reminder after the phone restarts.</p>
+    <p><strong>Internet and network state:</strong> used only for ads and for the store. The records work offline.</p>
+    <p><strong>Files:</strong> when you restore a backup, the app reads only the file you pick.</p>
+    <p>DoodhBook does not ask for your contacts, location, camera or microphone.</p>
+  </section>
+  <section class="card">
+    <h2>Advertising (free version only)</h2>
+    <p>To show and measure ads, Google may collect and use your device's advertising ID, IP address (which shows approximate location), device and app information, diagnostics, and how you interact with ads. Where the law requires it, you are asked for consent before any ad is loaded, and you can change your answer in Settings.</p>
+    <p>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. You can reset or delete your advertising ID in your phone's settings.</p>
+    <p>Nothing you enter in DoodhBook is given to the ads.</p>
+  </section>
+  <section class="card">
+    <h2>Purchases</h2>
+    <p>DoodhBook Pro is bought through Google Play, which handles the payment. DoodhBook learns only whether Pro is active, never your card or billing details.</p>
+  </section>
+  <section class="card">
+    <h2>Analytics and crash reports</h2>
+    <p>DoodhBook itself contains no analytics and no crash-reporting service.</p>
+  </section>
+  <section class="card">
+    <h2>Keeping and deleting data</h2>
+    <p>Your records stay on the phone until you delete them. Deleting a supplier or customer deletes everything recorded for them. Uninstalling the app or clearing its storage deletes all of its data. We hold no copy.</p>
+  </section>
+  <section class="card">
+    <h2>Children</h2>
+    <p>DoodhBook is made for adults who manage deliveries and bills. It is not directed at children.</p>
+  </section>
+  <section class="card">
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published at this address with a new date.</p>
+  </section>
+  <section class="card" id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this policy or the app: <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+  </section>
+</main>
+
+<footer><a href="/">All apps</a></footer>
+
+</body>
+</html>
