@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MileLog: Privacy Policy</title>
+<meta name="description" content="Privacy policy for MileLog, the offline mileage and trip log app.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#84CC16" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101A07" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png">
+<style>
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; font-display: swap; src: url(fonts/PlusJakartaSans-700.ttf) format("truetype"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; font-display: swap; src: url(fonts/PlusJakartaSans-800.ttf) format("truetype"); }
+
+  /* Colours from the app theme. Light: pale green paper with white cards and lime.
+     Dark: deep forest green with lime. */
+  :root {
+    --lime: #84CC16; --lime-deep: #5A9A0A;
+    --bg: #F5F8EE; --bg-alt: #E8F0D6; --surface: #FFFFFF; --border: #D9E2C6;
+    --text: #17230A; --muted: #526040; --heading: #3F6212; --link: #3F6212;
+    --hero-start: #203F0C; --hero-end: #090F04;
+    --shadow: 0 2px 4px rgba(44, 61, 18, .07), 0 14px 32px rgba(44, 61, 18, .10);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101A07; --bg-alt: #203213; --surface: #18250D; --border: #2C401A;
+      --text: #F1F7E6; --muted: #B4C2A2; --heading: #A3E635; --link: #A3E635;
+      --shadow: 0 14px 32px rgba(0, 0, 0, .45);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 400 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  h1, h2, th { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+
+  .hero {
+    background: linear-gradient(160deg, var(--hero-start), var(--hero-end));
+    color: #fff; padding: 44px 20px 88px; text-align: center;
+    border-bottom: 3px solid var(--lime);
+  }
+  .hero img { width: 88px; height: 88px; border-radius: 22px; display: block; margin: 0 auto 16px; filter: drop-shadow(0 12px 22px rgba(0, 0, 0, .45)); }
+  .hero h1 { margin: 0; font-size: clamp(25px, 5vw, 33px); font-weight: 800; line-height: 1.2; }
+  .hero p { margin: 6px 0 0; color: #DDE8CB; }
+  .chips { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .chip {
+    font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; color: #D9F99D;
+    background: rgba(132, 204, 22, .16); border: 1px solid rgba(132, 204, 22, .5);
+  }
+
+  main { max-width: 760px; margin: -58px auto 0; padding: 0 16px 40px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
+    padding: 22px 24px; margin-bottom: 16px; box-shadow: var(--shadow);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 19px; font-weight: 700; color: var(--heading); }
+  .card p { margin: 8px 0; }
+  .card > :last-child { margin-bottom: 0; }
+  ul { margin: 8px 0; padding-left: 1.25em; }
+  li { margin: 5px 0; }
+  li::marker { color: var(--lime-deep); }
+  a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+  .table-wrap { overflow-x: auto; margin-top: 10px; border-radius: 16px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: 0; }
+  th { background: var(--bg-alt); font-weight: 700; }
+
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 8px 16px 40px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="icon.png" alt="" width="88" height="88">
+  <h1>MileLog privacy policy</h1>
+  <p>Mileage and trip log that works offline</p>
+  <div class="chips">
+    <span class="chip">Your trips stay on your phone</span>
+    <span class="chip">No account</span>
+    <span class="chip">Works offline</span>
+  </div>
+  <p>Last updated: 26 December 2026</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Short version</h2>
+    <ul>
+      <li>Your trips, places, expenses, receipts and GPS tracks are stored only on your phone.</li>
+      <li>MileLog has no account, no sign-up and no server of its own. We cannot see any of your data.</li>
+      <li>The free version shows ads from Google AdMob. The ads software collects some device data, as described below. MileLog Pro has no ads.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>What stays on your phone</h2>
+    <p>Everything you enter is saved in the app's private storage on your device:</p>
+    <ul>
+      <li>trips (date, from, to, distance, odometer readings, category, purpose)</li>
+      <li>vehicles, places, rates and expenses</li>
+      <li>receipt photos you attach</li>
+      <li>GPS tracks of trips you record</li>
+      <li>PDF and CSV reports you create</li>
+      <li>your settings (language, theme, currency, units, tax-year start, reminder)</li>
+    </ul>
+    <p>The app is excluded from Android's automatic cloud backup.</p>
+  </section>
+
+  <section class="card">
+    <h2>Location</h2>
+    <p>Location is used only when you press <strong>Start</strong> on the Record screen, and only until you press <strong>Stop</strong>. While it is recording, Android shows a notification. The track is saved on your phone to measure the distance of the trip. It is not sent anywhere.</p>
+  </section>
+
+  <section class="card">
+    <h2>Camera and photos</h2>
+    <p>If you add a receipt, the photo you take or choose is copied into the app's private storage. It is not uploaded.</p>
+  </section>
+
+  <section class="card">
+    <h2>Permissions</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Permission</th><th>When it is used</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Location</td><td>When you start recording a trip</td><td>To measure the distance, only between Start and Stop. MileLog does not ask for background (&ldquo;all the time&rdquo;) location.</td></tr>
+          <tr><td>Notifications</td><td>When you start recording or turn on the daily reminder</td><td>To show that a trip is being recorded, and to remind you once a day</td></tr>
+          <tr><td>Foreground service</td><td>While a trip is recording</td><td>So recording continues when the screen is off, with a visible notification</td></tr>
+          <tr><td>Run at startup</td><td>With the reminder</td><td>So the reminder is set again after the phone restarts</td></tr>
+          <tr><td>Internet and advertising ID</td><td>Free version and purchases</td><td>Only for ads and for the store. The app itself works offline.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Advertising (free version only)</h2>
+    <p>The free version shows ads using Google AdMob (Google Mobile Ads SDK). To show and measure ads, Google may collect and use your device's advertising ID, IP address (which shows approximate location), device and app information, and how you interact with ads.</p>
+    <ul>
+      <li>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
+      <li>Where the law requires it (for example in the European Economic Area and the United Kingdom), the app asks for your consent before any ad is loaded. You can change that choice later in Settings under &ldquo;Ad privacy choices&rdquo;.</li>
+      <li>You can reset or delete your advertising ID in your phone's settings.</li>
+    </ul>
+    <p>Nothing you type into your log, no photo and no GPS track is given to the ads software. MileLog Pro does not load it at all.</p>
+  </section>
+
+  <section class="card">
+    <h2>Purchases</h2>
+    <p>MileLog Pro is a subscription bought through Google Play (or the App Store on iPhone). The store handles the payment. MileLog learns only whether a subscription is active, never your card or billing details.</p>
+  </section>
+
+  <section class="card">
+    <h2>Backups and shared files</h2>
+    <p>A backup is a ZIP file created on your phone. It goes only where you send it with your phone's share sheet. The same is true for PDF and CSV reports. A backup is not encrypted, so anyone who has the file can read it. Keep it somewhere safe.</p>
+  </section>
+
+  <section class="card">
+    <h2>Deleting your data</h2>
+    <ul>
+      <li>Delete single trips, expenses, vehicles, places, rates and reports inside the app.</li>
+      <li>The GPS track or photo of a deleted entry is removed the next time the app starts, once the file is at least an hour old.</li>
+      <li>Uninstall the app, or clear its storage in your phone's settings, to remove everything.</li>
+    </ul>
+    <p>Nothing is stored on a server of ours, so there is nothing else for us to delete.</p>
+  </section>
+
+  <section class="card">
+    <h2>Children</h2>
+    <p>MileLog is made for adults who drive for work. It is not directed at children.</p>
+  </section>
+
+  <section class="card">
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published at this address with a new date.</p>
+  </section>
+
+  <section class="card" id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this policy or the app:</p>
+    <p><strong>Email:</strong> <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+  </section>
+</main>
+
+<footer><a href="/">All apps</a></footer>
+
+</body>
+</html>
