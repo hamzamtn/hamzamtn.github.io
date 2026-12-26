@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FeeMinder: Privacy Policy</title>
+<meta name="description" content="Privacy policy for the FeeMinder school fee, van and tuition tracker app.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#C2410C" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#292220" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png">
+<style>
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; font-display: swap; src: url(fonts/PlusJakartaSans-700.ttf) format("truetype"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; font-display: swap; src: url(fonts/PlusJakartaSans-800.ttf) format("truetype"); }
+
+  /* Colours from the app theme: warm cream with white cards and school-bag orange, warm stone in dark mode. */
+  :root {
+    --accent: #F97316; --fill-start: #C2410C; --fill-end: #9A3412;
+    --bg: #FFF8F1; --bg-alt: #F6EFE8; --surface: #FFFFFF; --border: rgba(124, 45, 18, .12);
+    --text: #1C1917; --muted: #57534E; --heading: #C2410C; --link: #C2410C;
+    --shadow: 0 3px 0 #E2D5C8, 0 14px 32px rgba(124, 45, 18, .1);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #292220; --bg-alt: #1C1917; --surface: #3A322E; --border: rgba(253, 186, 116, .22);
+      --text: #FFF7ED; --muted: #D6CFC9; --heading: #FDBA74; --link: #FDBA74;
+      --shadow: 0 3px 0 #120F0E, 0 14px 32px rgba(5, 3, 2, .45);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 400 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  h1, h2, th { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+
+  .hero {
+    background: linear-gradient(135deg, var(--fill-start), var(--fill-end));
+    color: #fff; padding: 44px 20px 88px; text-align: center;
+  }
+  .hero img {
+    width: 84px; height: 84px; border-radius: 22px; display: block; margin: 0 auto 16px;
+    border: 1px solid rgba(255, 255, 255, .45);
+    box-shadow: 0 2px 4px rgba(95, 29, 10, .25), 0 16px 34px rgba(95, 29, 10, .35);
+  }
+  .hero h1 { margin: 0; font-size: clamp(25px, 5vw, 33px); font-weight: 800; line-height: 1.2; }
+  .hero p { margin: 6px 0 0; }
+  .chips { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .chip {
+    font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px;
+    background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .4);
+  }
+
+  main { max-width: 760px; margin: -58px auto 0; padding: 0 16px 40px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
+    padding: 22px 24px; margin-bottom: 16px; box-shadow: var(--shadow);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 19px; font-weight: 700; color: var(--heading); }
+  .card p { margin: 8px 0; }
+  .card > :last-child { margin-bottom: 0; }
+  ul { margin: 8px 0; padding-left: 1.25em; }
+  li { margin: 5px 0; }
+  li::marker { color: var(--accent); }
+  a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+  .table-wrap { overflow-x: auto; margin-top: 10px; border-radius: 16px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: 0; }
+  th { background: var(--bg-alt); font-weight: 700; }
+
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 8px 16px 40px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="icon.png" alt="" width="84" height="84">
+  <h1>FeeMinder privacy policy</h1>
+  <p>School fee, van and tuition tracker for parents</p>
+  <div class="chips">
+    <span class="chip">Your data stays on your phone</span>
+    <span class="chip">No account</span>
+    <span class="chip">Works offline</span>
+  </div>
+  <p>Last updated: 26 December 2026</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Short version</h2>
+    <p>FeeMinder helps parents keep track of school, van and tuition fees. This policy explains what the app does with your information.</p>
+    <ul>
+      <li>Everything you enter in FeeMinder is stored only on your phone.</li>
+      <li>FeeMinder has no account, no sign-in and no server of its own. We cannot see your data.</li>
+      <li>The free version shows ads from Google AdMob. The ads software collects some device data, as described below. FeeMinder Pro has no ads.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Data you enter</h2>
+    <p>Children's names, classes, schools and photos, fees and due dates, payments, receipt photos, and the names and phone numbers of the people you pay (school, van driver, tutor) are saved in the app's private storage on your phone. FeeMinder never uploads them.</p>
+    <p>This data leaves your phone only when you choose to:</p>
+    <ul>
+      <li><strong>Back up or hand over</strong>: creates a ZIP file that you save or send yourself. Anyone who has the file can read it, so share it only with people you trust.</li>
+      <li><strong>Share a year report, a receipt or a list of dues</strong>: goes through an app that you choose.</li>
+      <li><strong>Move to a new phone</strong>: your phone's own transfer tool may copy the app's data to the new phone.</li>
+    </ul>
+    <p>FeeMinder is left out of Android's automatic cloud backup.</p>
+  </section>
+
+  <section class="card">
+    <h2>Permissions</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Permission</th><th>When it is used</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Notifications</td><td>When you turn on reminders</td><td>To remind you around a due date</td></tr>
+          <tr><td>Run at startup, vibrate</td><td>With reminders</td><td>So reminders are set again after the phone restarts</td></tr>
+          <tr><td>Camera or photo picker</td><td>When you add a photo</td><td>To keep a receipt or a child's photo. Photos stay on your phone.</td></tr>
+          <tr><td>Internet, advertising ID</td><td>Free version and purchases</td><td>Only for ads and for the store. The app itself works offline.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>WhatsApp and calls</h2>
+    <p>When you tap a WhatsApp or call button, FeeMinder opens WhatsApp or your phone's dialler with the message or number filled in. Nothing is sent until you press send there.</p>
+  </section>
+
+  <section class="card">
+    <h2>Advertising (free version only)</h2>
+    <p>The free version shows ads using Google AdMob (Google Mobile Ads SDK). To show and measure ads, Google may collect and use your device's advertising ID, IP address (which shows approximate location), device and app information, and how you interact with ads. FeeMinder does not give Google anything you entered in the app.</p>
+    <ul>
+      <li>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
+      <li>You can reset or delete your advertising ID in your phone's settings, under Google &gt; Ads.</li>
+    </ul>
+    <p>Where the law requires it, for example in the European Economic Area, the UK and Switzerland, FeeMinder asks for your consent before it shows any ad. You can change your answer later in Settings, under &quot;Ad privacy choices&quot;.</p>
+    <p>Buying FeeMinder Pro removes ads.</p>
+  </section>
+
+  <section class="card">
+    <h2>Purchases</h2>
+    <p>FeeMinder Pro is a one-time purchase through Google Play. The store handles the payment. We never see your card or billing details.</p>
+  </section>
+
+  <section class="card">
+    <h2>Analytics and crash reports</h2>
+    <p>FeeMinder contains no analytics service and no crash-reporting service of its own.</p>
+  </section>
+
+  <section class="card">
+    <h2>Children</h2>
+    <p>FeeMinder is made for parents and guardians. It is not directed at children. Details about a child are entered by the parent and stay on the parent's phone.</p>
+  </section>
+
+  <section class="card">
+    <h2>Deleting your data</h2>
+    <p>You can delete children, fees and payments inside the app. Uninstalling the app, or clearing its storage in your phone's settings, deletes everything. We keep no copy. Backup files and reports you saved or sent elsewhere stay there until you delete them.</p>
+  </section>
+
+  <section class="card">
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published at this address with a new date.</p>
+  </section>
+
+  <section class="card" id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this policy or the app:</p>
+    <p><strong>Email:</strong> <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+  </section>
+</main>
+
+<footer><a href="/">All apps</a></footer>
+
+</body>
+</html>
