@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShiftStub: Privacy Policy</title>
+<meta name="description" content="Privacy policy for ShiftStub, the app that records the hours you work and checks your payslip against them.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1B2536" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1D2738" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png">
+<style>
+  @font-face { font-family: Archivo; font-weight: 100 900; font-display: swap; src: url(fonts/Archivo.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 100 900; font-display: swap; src: url(fonts/Inter.woff2) format("woff2"); }
+  @font-face { font-family: "IBM Plex Mono"; font-weight: 600; font-display: swap; src: url(fonts/IBMPlexMono-SemiBold.woff2) format("woff2"); }
+
+  /* Colours from the app theme: a manila time card, blue-black clock and one red stamp. */
+  :root {
+    --bg: #F5F4EF; --surface: #FFFFFF; --alt: #EAE8E0; --line: rgba(26, 28, 34, .12);
+    --text: #1A1C22; --muted: #565962; --primary: #1D4E89;
+    --clock: #1B2536; --card: #FBF3DC;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101216; --surface: #191C22; --alt: #232730; --line: rgba(238, 240, 244, .14);
+      --text: #EEF0F4; --muted: #A9AEBA; --primary: #8FBCEB;
+      --clock: #1D2738; --card: #E6DCC0;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  h1, h2 { font-family: Archivo, system-ui, sans-serif; line-height: 1.25; }
+
+  /* The clock */
+  .clock { background: var(--clock); color: #EEF0F4; padding: 32px 20px 104px; }
+  .clock > div { max-width: 680px; margin: 0 auto; display: flex; gap: 16px; align-items: center; }
+  .clock img { width: 64px; height: 64px; border-radius: 14px; border: 1px solid rgba(238, 240, 244, .2); flex: none; }
+  .clock h1 { margin: 0; font-size: clamp(24px, 5.5vw, 30px); font-weight: 700; }
+  .clock p { margin: 2px 0 0; color: #C3C8D3; }
+
+  main { max-width: 720px; margin: -72px auto 0; padding: 0 20px 32px; }
+
+  /* The time card. It is paper, so its ink is the same in dark mode. */
+  .timecard {
+    background: var(--card); color: #1A1C22; padding: 22px 24px 20px; border-radius: 6px;
+    clip-path: polygon(0 0, calc(100% - 30px) 0, 100% 30px, 100% 100%, 0 100%);
+  }
+  .timecard h2 { margin: 0 36px 0 0; font-size: 20px; font-weight: 700; }
+  .stamped { font: 600 14px/1.5 "IBM Plex Mono", ui-monospace, monospace; color: #1D4E89; margin: 2px 0 12px; }
+  .timecard ul { list-style: none; margin: 0; padding: 0; }
+  .timecard li { padding: 10px 0; border-top: 1px solid rgba(86, 80, 57, .35); }
+  .stamp {
+    display: inline-block; margin: 10px 0 4px; padding: 5px 12px; transform: rotate(-3deg);
+    border: 3px solid #A3221B; border-radius: 6px; color: #A3221B;
+    font: 700 16px/1.3 Archivo, system-ui, sans-serif;
+  }
+
+  section { padding: 24px 0 4px; }
+  section + section { border-top: 1px solid var(--line); margin-top: 20px; }
+  section h2 { margin: 0 0 8px; font-size: 20px; font-weight: 600; }
+  section p { margin: 8px 0; }
+  section ul { margin: 8px 0; padding-left: 1.25em; }
+  section li { margin: 6px 0; }
+  a { color: var(--primary); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  a:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: 2px; }
+
+  .table-wrap { overflow-x: auto; margin-top: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--line); }
+  tr:last-child td { border-bottom: 0; }
+  th { background: var(--alt); font-weight: 600; }
+
+  footer { max-width: 720px; margin: 0 auto; padding: 8px 20px 40px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header class="clock">
+  <div>
+    <img src="icon.png" alt="" width="64" height="64">
+    <div>
+      <h1>ShiftStub privacy policy</h1>
+      <p>Records the hours you work and checks your payslip against them</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="timecard">
+    <h2>Short version</h2>
+    <p class="stamped">Last updated 30 December 2026</p>
+    <ul>
+      <li>Your jobs, hours, pay and payslips are stored only on your phone, in an encrypted database.</li>
+      <li>There is no account, no sign-in and no server of ours. We cannot see your records.</li>
+      <li>ShiftStub never contacts your employer.</li>
+      <li>The app shows ads from Google AdMob. The ads software collects some device data, described below. It never receives your jobs, hours or pay.</li>
+    </ul>
+    <span class="stamp">Your records stay on your phone</span>
+  </div>
+
+  <section>
+    <h2>Data you enter</h2>
+    <p>Job names, hourly rates and pay rules, shifts, breaks, tips, notes, and the amounts you copy from a payslip are saved in the app's private storage on your phone. The database is encrypted, and its key is kept in your phone's secure key storage. Android's automatic cloud backup is switched off for this app.</p>
+    <p>None of this is sent to us or to the ads software. It leaves your phone only when you choose to share or copy a message about a payslip. The app writes a draft, you can change it, and you choose the app that sends it.</p>
+  </section>
+
+  <section>
+    <h2>Keeping and deleting your data</h2>
+    <p>Your records stay on your phone until you delete them. You can delete single shifts and payslips in the app. To delete everything, clear the app's storage in your phone's settings or uninstall the app. We hold no copy, so there is nothing to delete anywhere else, and we cannot recover records that are lost or deleted.</p>
+  </section>
+
+  <section>
+    <h2>Advertising</h2>
+    <p>ShiftStub shows ads using Google AdMob (Google Mobile Ads SDK). To show and measure ads and to prevent fraud, Google may collect and use your device's advertising ID, IP address (which shows approximate location), device and app information, diagnostic information, and how you interact with ads. Where the law requires it, you are asked for consent before any ad is requested.</p>
+    <ul>
+      <li>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
+      <li>You can reset or delete your advertising ID in your phone's settings, under Google &gt; Ads.</li>
+      <li>If you were asked for consent, you can change your answer in the app under About and privacy &gt; Ad choices.</li>
+    </ul>
+    <p>Ads are not shown on the clock or on screens where you type.</p>
+  </section>
+
+  <section>
+    <h2>Permissions</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Notifications</td><td>Shows the running shift and reminds you if you may have forgotten to clock out. You are asked at your first clock-in, and clocking in works if you refuse.</td></tr>
+          <tr><td>Run at startup</td><td>Sets the reminder again after the phone restarts.</td></tr>
+          <tr><td>Internet and network state</td><td>Used for ads. Recording shifts and checking pay work offline.</td></tr>
+          <tr><td>Advertising ID</td><td>Used by Google AdMob, as described above.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>ShiftStub does not ask for your location, contacts, camera or files.</p>
+  </section>
+
+  <section>
+    <h2>Analytics and crash reports</h2>
+    <p>We do not add any analytics or crash-reporting service of our own. Google's ads software collects its own diagnostic information, as described above.</p>
+  </section>
+
+  <section>
+    <h2>A personal record</h2>
+    <p>ShiftStub is a personal record. It is not payroll, tax or legal advice. Your contract and local law decide what you are owed.</p>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <p>ShiftStub is made for people who work and are paid by the hour. It is not directed at children.</p>
+  </section>
+
+  <section>
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published at this address with a new date.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this policy or the app: <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+  </section>
+</main>
+
+<footer><a href="/">All apps</a></footer>
+
+</body>
+</html>
