@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aqua Sort: Color Puzzle: Privacy Policy</title>
+<meta name="description" content="Privacy policy for Aqua Sort: Color Puzzle, the relaxing water sorting puzzle game.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#3FB4F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#052449" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: "Fredoka"; src: url("fonts/Fredoka-600.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/Nunito-600.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/Nunito-800.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+:root {
+  --sky-top: #9EE4FF; --sky-mid: #3FA9EE; --sky-deep: #1E63B8;
+  --card: #FFFFFF; --text: #10243F; --muted: #55698A; --line: #DCE8F5;
+  --link: #0F6FD6; --chip: #E6F4FF; --on-sky: #FFFFFF;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sky-top: #0B3A6E; --sky-mid: #072C57; --sky-deep: #041A38;
+    --card: #0E2A4D; --text: #EAF4FF; --muted: #A9BEDA; --line: #1D4170;
+    --link: #7CC8FF; --chip: #12365F; --on-sky: #EAF4FF;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; color: var(--text);
+  font: 600 17px/1.6 "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(180deg, var(--sky-top) 0, var(--sky-mid) 420px, var(--sky-deep) 100%) fixed;
+  min-height: 100vh;
+}
+h1, h2 { font-family: "Fredoka", "Nunito", system-ui, sans-serif; font-weight: 600; line-height: 1.2; margin: 0; }
+header { position: relative; overflow: hidden; padding: 40px 20px 28px; color: var(--on-sky); }
+header .row { max-width: 760px; margin: 0 auto; display: flex; gap: 18px; align-items: center; position: relative; }
+header img { border-radius: 20px; box-shadow: 0 8px 20px rgba(4, 26, 56, .35); flex: none; }
+header h1 { font-size: clamp(26px, 6vw, 36px); text-shadow: 0 2px 0 rgba(4, 26, 56, .25); }
+header p { margin: 4px 0 0; opacity: .95; }
+.bubble { position: absolute; border: 2px solid rgba(255, 255, 255, .45); border-radius: 50%; }
+main { max-width: 760px; margin: 0 auto; padding: 0 16px 24px; }
+section, .summary {
+  background: var(--card); border-radius: 22px; padding: 22px 22px 20px; margin: 0 0 16px;
+  box-shadow: 0 6px 0 rgba(4, 26, 56, .12), 0 14px 30px rgba(4, 26, 56, .16);
+}
+.summary { position: relative; overflow: hidden; padding-top: 30px; }
+.summary::before { /* the four sorted colours */
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 10px;
+  background: linear-gradient(90deg, #FF4D5E 0 25%, #FFD23F 25% 50%, #2FD67B 50% 75%, #22C7D6 75% 100%);
+}
+h2 { font-size: 22px; margin-bottom: 8px; }
+p { margin: 0 0 10px; }
+p:last-child, ul:last-child { margin-bottom: 0; }
+ul { margin: 0 0 10px; padding-left: 22px; }
+li { margin: 4px 0; }
+a { color: var(--link); font-weight: 800; }
+.date { color: var(--muted); font-size: 15px; }
+.chip { display: inline-block; margin-top: 12px; padding: 6px 14px; border-radius: 999px; background: var(--chip); color: var(--link); font-weight: 800; font-size: 15px; }
+.table { overflow-x: auto; margin: 0 0 10px; }
+table { width: 100%; border-collapse: collapse; font-size: 16px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 10px 9px 0; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 800; font-size: 14px; }
+tr:last-child td { border-bottom: 0; }
+footer { text-align: center; padding: 6px 16px 36px; }
+footer a { color: var(--on-sky); }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="bubble" style="width:26px;height:26px;left:6%;top:18px"></span>
+  <span class="bubble" style="width:14px;height:14px;left:38%;top:12px"></span>
+  <span class="bubble" style="width:34px;height:34px;right:8%;top:30px"></span>
+  <span class="bubble" style="width:12px;height:12px;right:26%;bottom:14px"></span>
+  <div class="row">
+    <img src="icon.png" alt="" width="72" height="72">
+    <div>
+      <h1>Aqua Sort privacy policy</h1>
+      <p>Aqua Sort: Color Puzzle, the relaxing water sorting game</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="summary">
+    <h2>Short version</h2>
+    <p class="date">Last updated 31 December 2026</p>
+    <ul>
+      <li>There is no account and no sign-in. We do not ask for your name, email, contacts, photos or location.</li>
+      <li>Your levels, coins and settings are stored only on your device. We have no server and cannot see them.</li>
+      <li>The game shows ads from Google AdMob. The ads software collects some device data, described below.</li>
+      <li>The game works fully offline. Offline, no ads load and nothing is sent.</li>
+    </ul>
+    <span class="chip">Your progress stays on your device</span>
+  </div>
+
+  <section>
+    <h2>Data stored on your device</h2>
+    <p>The game saves your current level, completed levels, coins, statistics, achievements, unlocked themes and bottles, daily rewards, settings and any unfinished puzzle. This is kept in the app's private storage on your device and is never sent to us.</p>
+    <p>Uninstalling the game or clearing its data deletes all of it. If Android backup is switched on for your phone, Google may include this game data in your own device backup, under your Google account.</p>
+  </section>
+
+  <section>
+    <h2>Advertising</h2>
+    <p>The game shows a banner on the home screen, occasional full-screen ads between levels, and optional reward ads that you choose to watch for a hint, an extra bottle or bonus coins. The ads are provided by Google AdMob.</p>
+    <p>To show and measure ads and to prevent fraud, Google's ads software may collect:</p>
+    <ul>
+      <li>your device's advertising ID and similar device identifiers,</li>
+      <li>your IP address, which gives an approximate location,</li>
+      <li>device and app information, such as model, system version and diagnostics,</li>
+      <li>how you interact with ads.</li>
+    </ul>
+    <p>This data goes to Google, not to us. It never includes your game progress. Google describes its use at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> and in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <p>Where the law requires it, for example in the European Economic Area, the United Kingdom and Switzerland, the game asks for your consent before personalised ads are shown. You can change that choice at any time in the game under Settings, Ad privacy choices. You can also reset or delete your advertising ID in your phone's Android settings.</p>
+  </section>
+
+  <section>
+    <h2>Purchases</h2>
+    <p>The optional one-time "Remove Ads" purchase is handled by Google Play. We receive only a confirmation that the purchase exists. We never see your card or payment details. Removing ads turns off the banner and the full-screen ads; reward ads stay available because you choose to watch them.</p>
+  </section>
+
+  <section>
+    <h2>Permissions</h2>
+    <div class="table">
+      <table>
+        <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Internet and network state</td><td>Loading ads and the Remove Ads purchase. Playing works offline.</td></tr>
+          <tr><td>Vibration</td><td>Light vibration when you pour. You can turn it off in Settings.</td></tr>
+          <tr><td>Advertising ID</td><td>Used by Google AdMob, as described above.</td></tr>
+          <tr><td>Billing</td><td>Used by Google Play for the Remove Ads purchase.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The game does not ask for your location, contacts, camera, microphone, photos or files.</p>
+  </section>
+
+  <section>
+    <h2>Analytics and crash reports</h2>
+    <p>We do not add any analytics or crash-reporting service of our own. Google's ads software collects its own diagnostic information, as described above.</p>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <p>The game is made for a general audience and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+  </section>
+
+  <section>
+    <h2>Your choices</h2>
+    <ul>
+      <li>Play offline: no ads load and nothing is sent.</li>
+      <li>Change or withdraw ad consent in Settings, Ad privacy choices, where that option is shown.</li>
+      <li>Turn off ad personalisation or delete your advertising ID in Android settings.</li>
+      <li>Delete all game data by uninstalling the game or clearing its storage.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published at this address with a new date.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this policy or the game: <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+  </section>
+</main>
+
+<footer><a href="/">All apps</a></footer>
+
+</body>
+</html>
