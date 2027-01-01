@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FreshShelf: Privacy Policy</title>
+<meta name="description" content="Privacy policy for FreshShelf, the offline expiry tracker for your fridge, freezer and pantry.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#059669" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#06231A" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png">
+<style>
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; font-display: swap; src: url(fonts/PlusJakartaSans-700.ttf) format("truetype"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; font-display: swap; src: url(fonts/PlusJakartaSans-800.ttf) format("truetype"); }
+
+  /* Colours from the app theme: brand mint on pale green paper, deep forest green in dark mode. */
+  :root {
+    --mint: #34D399; --fill-start: #047857; --fill-end: #06231A;
+    --bg: #F0FAF5; --bg-alt: #E3F6EC; --surface: #FFFFFF; --border: #D3E9DE;
+    --text: #06231A; --muted: #48625A; --heading: #0A6B4A; --link: #0A6B4A;
+    --shadow: 0 2px 4px rgba(6, 35, 26, .07), 0 14px 32px rgba(6, 35, 26, .08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fill-start: #0F5A41; --fill-end: #06231A;
+      --bg: #06231A; --bg-alt: #134433; --surface: #0D3527; --border: #1F5742;
+      --text: #ECFDF5; --muted: #A9C7BA; --heading: #6EE7B7; --link: #6EE7B7;
+      --shadow: 0 14px 32px rgba(0, 0, 0, .4);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 400 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  h1, h2, th { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+
+  .hero {
+    background: linear-gradient(135deg, #059669, var(--fill-start) 50%, var(--fill-end));
+    color: #fff; padding: 44px 20px 88px; text-align: center;
+  }
+  @media (prefers-color-scheme: dark) {
+    .hero { background: linear-gradient(135deg, #047857, var(--fill-start) 45%, var(--fill-end)); }
+  }
+  .hero img {
+    width: 84px; height: 84px; border-radius: 22px; display: block; margin: 0 auto 16px;
+    border: 1px solid rgba(255, 255, 255, .4);
+    box-shadow: 0 2px 4px rgba(3, 25, 18, .3), 0 16px 34px rgba(3, 25, 18, .4);
+  }
+  .hero h1 { margin: 0; font-size: clamp(25px, 5vw, 33px); font-weight: 800; line-height: 1.2; }
+  .hero p { margin: 6px 0 0; }
+  .chips { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .chip {
+    font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px;
+    background: rgba(255, 255, 255, .18); border: 1px solid rgba(255, 255, 255, .38);
+  }
+
+  main { max-width: 760px; margin: -58px auto 0; padding: 0 16px 40px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
+    padding: 22px 24px; margin-bottom: 16px; box-shadow: var(--shadow);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 19px; font-weight: 700; color: var(--heading); }
+  .card p { margin: 8px 0; }
+  .card > :last-child { margin-bottom: 0; }
+  ul { margin: 8px 0; padding-left: 1.25em; }
+  li { margin: 5px 0; }
+  li::marker { color: var(--mint); }
+  a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+  .table-wrap { overflow-x: auto; margin-top: 10px; border-radius: 16px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: 0; }
+  th { background: var(--bg-alt); font-weight: 700; }
+
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 8px 16px 40px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="icon.png" alt="" width="84" height="84">
+  <h1>FreshShelf privacy policy</h1>
+  <p>Expiry tracker for your fridge, freezer and pantry</p>
+  <div class="chips">
+    <span class="chip">Your food list stays on your phone</span>
+    <span class="chip">No account</span>
+    <span class="chip">Works offline</span>
+  </div>
+  <p>Last updated: 1 January 2027</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Short version</h2>
+    <p>FreshShelf shows which food to use first. This policy explains what the app does with your information.</p>
+    <ul>
+      <li>Everything you enter is stored only on your phone.</li>
+      <li>FreshShelf has no account, no sign-in and no server of its own. We cannot see your data.</li>
+      <li>The free version shows ads from Google AdMob. The ads software collects some device data, as described below. FreshShelf Pro has no ads.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Data you enter</h2>
+    <p>The app saves what you add: item names, barcodes, categories, places, expiry and opened dates, quantities and prices; what was used or wasted and why; your shopping list; and your settings. It is kept in the app's private storage on your phone and is not sent to us. Android's cloud backup of the app's data is switched off. If you move to a new phone with Android's own transfer tool, that tool may copy the app's data to it.</p>
+    <p>This data leaves your phone only when you choose to:</p>
+    <ul>
+      <li><strong>Save or share a backup</strong>: creates a ZIP file that you save or send wherever you choose. The file is not encrypted, so send it only to people you trust.</li>
+      <li><strong>Household share</strong>: shows a QR code that holds the items on your shelves. Anyone who scans it can read them.</li>
+      <li><strong>Share a PDF report</strong>: creates a waste report that you send through an app that you choose.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Permissions</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Permission</th><th>When it is used</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Camera</td><td>When you scan a barcode, an expiry date or a household code</td><td>Pictures are read on your phone. They are not sent anywhere, and the photo of an expiry date is deleted after it is read.</td></tr>
+          <tr><td>Notifications</td><td>When you turn on the daily digest</td><td>To remind you once a day of food to use first</td></tr>
+          <tr><td>Alarms and reminders, run at startup</td><td>With the daily digest</td><td>So the reminder arrives on time and is set again after the phone restarts</td></tr>
+          <tr><td>Internet</td><td>Ads and purchases</td><td>Only for ads and for the store. The app itself works offline.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Text and barcodes are read with Google ML Kit, which works on your phone. ML Kit may send Google technical information about its own use, such as device and app details and performance figures, but not your pictures or the text in them. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">developers.google.com/ml-kit/android-data-disclosure</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2>Advertising (free version only)</h2>
+    <p>The free version shows ads using Google AdMob (Google Mobile Ads SDK). To show and measure ads and to prevent fraud, Google may collect and use your device's advertising ID, IP address (which shows approximate location), device and app information, diagnostic information, and how you interact with ads. Your food list, prices and pictures are never given to the ads software.</p>
+    <ul>
+      <li>In the EEA, the UK and Switzerland you are asked for consent before any ad is loaded. Where the law requires it, you can change your answer in the app under Settings &gt; Ad privacy choices.</li>
+      <li>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
+      <li>You can reset or delete your advertising ID, or turn off ad personalisation, in your phone's settings under Google &gt; Ads.</li>
+    </ul>
+    <p>Ads are never shown while you fill in a form. Buying FreshShelf Pro removes ads.</p>
+  </section>
+
+  <section class="card">
+    <h2>Purchases</h2>
+    <p>FreshShelf Pro is a monthly subscription or a one-time purchase, bought through Google Play. Google handles the payment. FreshShelf receives only whether the purchase is active, never your card or billing details.</p>
+  </section>
+
+  <section class="card">
+    <h2>Analytics and crash reports</h2>
+    <p>We have added no analytics and no crash-reporting service to FreshShelf. The Google software named above may collect its own technical data as described.</p>
+  </section>
+
+  <section class="card">
+    <h2>Deleting your data</h2>
+    <p>You can delete items inside the app. Uninstalling the app, or clearing its storage, deletes everything. We hold no copy, so there is nothing to delete anywhere else, and we cannot recover data for you. Backups and PDFs that you saved or sent elsewhere stay there until you delete them.</p>
+  </section>
+
+  <section class="card">
+    <h2>Children</h2>
+    <p>FreshShelf is made for adults. It is not directed at children, and we do not knowingly collect information from them.</p>
+  </section>
+
+  <section class="card">
+    <h2>Food safety</h2>
+    <p>FreshShelf shows dates as you entered them. It does not judge whether food is safe to eat.</p>
+  </section>
+
+  <section class="card">
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published at this address with a new date.</p>
+  </section>
+
+  <section class="card" id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this policy or the app:</p>
+    <p><strong>Email:</strong> <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+  </section>
+</main>
+
+<footer><a href="/">All apps</a></footer>
+
+</body>
+</html>
