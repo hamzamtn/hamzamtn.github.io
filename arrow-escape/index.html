@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arrow Escape Puzzle: Privacy Policy</title>
+<meta name="description" content="Privacy policy for Arrow Escape Puzzle, the tap-and-clear arrow puzzle game for Android.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#8ccfff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c2b7c" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: "Outfit"; src: url("fonts/Outfit.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root {
+  --top: #8ccfff; --bottom: #e6f6ff; --card: #ffffff; --edge: #b9d6f2; --line: #dfeaf6;
+  --text: #16204a; --muted: #55608a; --link: #1f55d8; --cell: rgba(255, 255, 255, .5); --title: #14225f; --chip: #e7f0ff;
+  --a0: #f0434a; --a1: #f08c00; --a2: #12a86f; --a3: #2f6dff; --a4: #8b4fe0; --a5: #e23aa0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --top: #1c2b7c; --bottom: #0d1645; --card: #24318a; --edge: #3a4db0; --line: #3a4aa6;
+    --text: #f2f5ff; --muted: #b9c3f0; --link: #9dc1ff; --cell: rgba(255, 255, 255, .08); --title: #ffffff; --chip: #30409f;
+    --a0: #ff6a70; --a1: #ffae3b; --a2: #2fd596; --a3: #6c9bff; --a4: #b88af8; --a5: #ff74c4;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--bottom); }
+body {
+  margin: 0; min-height: 100vh; color: var(--text);
+  font: 400 17px/1.6 "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(180deg, var(--top), var(--bottom) 760px) no-repeat;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 32px; padding-bottom: 28px; }
+header img { display: block; margin-bottom: 14px; }
+h1 { margin: 0; font-size: clamp(30px, 7.5vw, 44px); font-weight: 800; line-height: 1.05; letter-spacing: -.02em; color: var(--title); }
+header p { margin: 10px 0 0; font-weight: 500; color: var(--title); }
+.board { flex: none; width: min(42vw, 264px); height: auto; overflow: visible; }
+.board rect { fill: var(--cell); }
+.board g { stroke-linecap: round; stroke-linejoin: round; }
+.board path { fill: none; stroke-width: 9; }
+.board .tip { stroke-width: 5; }
+.go { animation: escape 1.1s .7s cubic-bezier(.5, 0, .8, .4) forwards; }
+@keyframes escape { 60% { opacity: 1; } to { transform: translateX(190px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .go { animation: none; } }
+section { background: var(--card); border: 2px solid var(--edge); border-bottom-width: 5px; border-radius: 22px; padding: 20px 20px 18px; margin: 0 0 14px; }
+h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; font-size: 21px; font-weight: 700; line-height: 1.25; }
+h2 svg { flex: none; width: 30px; height: 18px; fill: currentColor; stroke: currentColor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+p { margin: 0 0 10px; }
+ul { margin: 0 0 10px; padding-left: 20px; }
+li { margin: 5px 0; }
+section > :last-child { margin-bottom: 0; }
+a { color: var(--link); font-weight: 600; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid var(--a1); outline-offset: 2px; border-radius: 4px; }
+.date { color: var(--muted); font-size: 15px; }
+dl { margin: 0 0 10px; }
+dl div { display: grid; grid-template-columns: 11em 1fr; gap: 2px 16px; padding: 10px 0; border-top: 1px solid var(--line); }
+dl div:first-child { border-top: 0; padding-top: 2px; }
+dt { font-weight: 600; }
+dd { margin: 0; color: var(--muted); }
+@media (max-width: 520px) { dl div { grid-template-columns: 1fr; } }
+footer { text-align: center; padding: 10px 16px 40px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div>
+      <img src="icon.png" alt="" width="64" height="64">
+      <h1>Privacy policy</h1>
+      <p>Arrow Escape Puzzle for Android</p>
+    </div>
+    <svg class="board" viewBox="0 0 200 160" aria-hidden="true">
+      <rect x="6" y="2" width="28" height="28" rx="7"/>
+      <rect x="38" y="2" width="28" height="28" rx="7"/>
+      <rect x="70" y="2" width="28" height="28" rx="7"/>
+      <rect x="102" y="2" width="28" height="28" rx="7"/>
+      <rect x="134" y="2" width="28" height="28" rx="7"/>
+      <rect x="166" y="2" width="28" height="28" rx="7"/>
+      <rect x="6" y="34" width="28" height="28" rx="7"/>
+      <rect x="38" y="34" width="28" height="28" rx="7"/>
+      <rect x="70" y="34" width="28" height="28" rx="7"/>
+      <rect x="102" y="34" width="28" height="28" rx="7"/>
+      <rect x="134" y="34" width="28" height="28" rx="7"/>
+      <rect x="166" y="34" width="28" height="28" rx="7"/>
+      <rect x="6" y="66" width="28" height="28" rx="7"/>
+      <rect x="38" y="66" width="28" height="28" rx="7"/>
+      <rect x="70" y="66" width="28" height="28" rx="7"/>
+      <rect x="102" y="66" width="28" height="28" rx="7"/>
+      <rect x="134" y="66" width="28" height="28" rx="7"/>
+      <rect x="166" y="66" width="28" height="28" rx="7"/>
+      <rect x="6" y="98" width="28" height="28" rx="7"/>
+      <rect x="38" y="98" width="28" height="28" rx="7"/>
+      <rect x="70" y="98" width="28" height="28" rx="7"/>
+      <rect x="102" y="98" width="28" height="28" rx="7"/>
+      <rect x="134" y="98" width="28" height="28" rx="7"/>
+      <rect x="166" y="98" width="28" height="28" rx="7"/>
+      <rect x="6" y="130" width="28" height="28" rx="7"/>
+      <rect x="38" y="130" width="28" height="28" rx="7"/>
+      <rect x="70" y="130" width="28" height="28" rx="7"/>
+      <rect x="102" y="130" width="28" height="28" rx="7"/>
+      <rect x="134" y="130" width="28" height="28" rx="7"/>
+      <rect x="166" y="130" width="28" height="28" rx="7"/>
+      <g stroke="var(--a0)"><path d="M20 80L20 19"/><path class="tip" style="fill:var(--a0)" d="M20 6L27 17L13 17Z"/></g>
+      <g stroke="var(--a1)"><path d="M52 16L113 16"/><path class="tip" style="fill:var(--a1)" d="M126 16L115 23L115 9Z"/></g>
+      <g stroke="var(--a2)"><path d="M52 80L52 48L113 48"/><path class="tip" style="fill:var(--a2)" d="M126 48L115 55L115 41Z"/></g>
+      <g stroke="var(--a3)"><path d="M180 16L180 77"/><path class="tip" style="fill:var(--a3)" d="M180 90L173 79L187 79Z"/></g>
+      <g stroke="var(--a5)"><path d="M148 48L148 112L87 112"/><path class="tip" style="fill:var(--a5)" d="M74 112L85 105L85 119Z"/></g>
+      <g class="go" stroke="var(--a4)"><path d="M20 112L20 144L81 144"/><path class="tip" style="fill:var(--a4)" d="M94 144L83 151L83 137Z"/></g>
+      <g stroke="var(--a1)"><path d="M180 144L180 115"/><path class="tip" style="fill:var(--a1)" d="M180 102L187 113L173 113Z"/></g>
+    </svg>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2><svg viewBox="0 0 30 18" style="color:var(--a0)" aria-hidden="true"><path d="M3 9H18M19 4L26 9L19 14Z"/></svg>Short version</h2>
+    <p class="date">Last updated 2 January 2027</p>
+    <ul>
+      <li>There is no account and no sign-in. We do not ask for your name, email, contacts, photos or location.</li>
+      <li>Your levels, coins, purchases and settings are stored on your device. We have no game server and cannot see them.</li>
+      <li>The game shows ads from Google AdMob. Google's ads software collects some device data, described below.</li>
+      <li>The puzzles work offline. Offline, no ads load.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 30 18" style="color:var(--a1)" aria-hidden="true"><path d="M3 9H18M19 4L26 9L19 14Z"/></svg>Who we are</h2>
+    <p>Arrow Escape Puzzle (package name com.appshapp.arrowescape) is published under the APPSHAPP brand. In this policy "we" means its developer. You can reach us at <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a>.</p>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 30 18" style="color:var(--a2)" aria-hidden="true"><path d="M3 9H18M19 4L26 9L19 14Z"/></svg>Data kept on your device</h2>
+    <p>The game saves your progress, scores, statistics, coins and coin history, boosters, achievements, themes, settings, purchased upgrades and any unfinished puzzle. It also saves the player name shown in the game, which starts as a random name like "Player1234" and which you can change. None of this is sent to us.</p>
+    <p>If Android backup is switched on for your phone, Google may include this game data in your own device backup, under your Google account.</p>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 30 18" style="color:var(--a3)" aria-hidden="true"><path d="M3 9H18M19 4L26 9L19 14Z"/></svg>Advertising</h2>
+    <p>The game shows banners on some menu screens, occasional full-screen ads between levels, and optional reward videos that you choose to watch. The ads come from Google AdMob. To show and measure ads and to prevent fraud, Google's ads software may collect:</p>
+    <ul>
+      <li>your device's advertising ID and similar device identifiers,</li>
+      <li>your IP address, which gives an approximate location,</li>
+      <li>device and app information, such as model, system version and diagnostics,</li>
+      <li>how you interact with ads and with the app while ads are in use.</li>
+    </ul>
+    <p>This data goes to Google and its advertising partners, not to us. It does not include your game progress. Google explains its use at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> and in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <p>Where the law requires it, for example in the European Economic Area, the United Kingdom and Switzerland, the game asks for your consent before requesting ads. Where that applies, you can change your choice in the game under Settings, Ad privacy choices.</p>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 30 18" style="color:var(--a4)" aria-hidden="true"><path d="M3 9H18M19 4L26 9L19 14Z"/></svg>Purchases</h2>
+    <p>Optional purchases (coin packs, hint and booster packs, Remove Ads and the Premium Themes Pack) are handled by Google Play. The game receives a confirmation of the purchase on your device so that it can deliver the item. We never see your card or payment details.</p>
+    <p>Remove Ads turns off banners and full-screen ads. Reward videos stay available because you choose to watch them.</p>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 30 18" style="color:var(--a5)" aria-hidden="true"><path d="M3 9H18M19 4L26 9L19 14Z"/></svg>Permissions</h2>
+    <dl>
+      <div><dt>Internet and network state</dt><dd>Loading ads, making purchases and noticing when you are offline.</dd></div>
+      <div><dt>Advertising ID</dt><dd>Used by Google AdMob, as described above.</dd></div>
+      <div><dt>Billing</dt><dd>Used by Google Play for optional purchases.</dd></div>
+      <div><dt>Notifications</dt><dd>One optional daily reminder, created on your device. It is off until you switch it on in Settings.</dd></div>
+      <div><dt>Vibration</dt><dd>Light feedback while you play. You can turn it off in Settings.</dd></div>
+      <div><dt>Run at startup, keep awake</dt><dd>Putting the daily reminder back after a restart, and letting the ads and app software finish short tasks.</dd></div>
+    </dl>
+    <p>The game does not ask for your location, contacts, camera, microphone, photos or files.</p>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 30 18" style="color:var(--a0)" aria-hidden="true"><path d="M3 9H18M19 4L26 9L19 14Z"/></svg>Analytics and crash reports</h2>
+    <p>We do not use an analytics or crash-reporting service of our own. Google's ads software collects its own diagnostic information, and Google Play may give us anonymous, combined statistics about installs and crashes.</p>
+  </section>
+
+  <section id="delete">
+    <h2><svg viewBox="0 0 30 18" style="color:var(--a1)" aria-hidden="true"><path d="M3 9H18M19 4L26 9L19 14Z"/></svg>Keeping and deleting your data</h2>
+    <ul>
+      <li>Game data stays on your device until you delete it. Use Settings, Reset progress in the game, or clear the app's storage in Android settings.</li>
+      <li>Uninstalling the game also removes it from the device. A copy in your own Google backup follows your Google backup settings.</li>
+      <li>You can reset or delete your advertising ID in Android settings, under Google, Ads.</li>
+      <li>If you email us, we keep your message only as long as needed to help you. Ask us and we will delete it.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 30 18" style="color:var(--a2)" aria-hidden="true"><path d="M3 9H18M19 4L26 9L19 14Z"/></svg>Your rights</h2>
+    <p>Depending on where you live, you may have the right to see, correct or delete personal data, to object to its use, to withdraw consent, and to complain to your data protection authority. We hold no game data about you, but you can email us with any request. For data collected by Google, use the links in the Advertising section.</p>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 30 18" style="color:var(--a3)" aria-hidden="true"><path d="M3 9H18M19 4L26 9L19 14Z"/></svg>Children</h2>
+    <p>The game is made for a general audience and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 30 18" style="color:var(--a4)" aria-hidden="true"><path d="M3 9H18M19 4L26 9L19 14Z"/></svg>Changes</h2>
+    <p>If this policy changes, for example because a new online feature is added, the new version will be published at this address with a new date.</p>
+  </section>
+
+  <section id="contact">
+    <h2><svg viewBox="0 0 30 18" style="color:var(--a5)" aria-hidden="true"><path d="M3 9H18M19 4L26 9L19 14Z"/></svg>Contact</h2>
+    <p>Questions about this policy or the game: <a href="mailto:srwebgeek@gmail.com">srwebgeek@gmail.com</a></p>
+  </section>
+</main>
+
+<footer><a href="/">All apps</a></footer>
+
+</body>
+</html>
